@@ -8,7 +8,7 @@ The question goes back to Kerr's paper of 1963. As far as our search shows, this
 
 ## The theorem
 
-For every a/M ≠ 0 and every sufficiently small M/R there is a body of perfect fluid whose exterior is exactly the Kerr metric with mass M and spin parameter a. For a = M, extreme Kerr, this is proved in Lean; for all other ratios the proof is written. The range abs(a) > M is included: there the vacuum Kerr metric has a naked singularity, and here a regular fluid body takes its place.
+For every a/M ≠ 0 and every sufficiently small M/R there is a body of perfect fluid whose exterior is exactly the Kerr metric with mass M and spin parameter a. This is proved in Lean. The range abs(a) > M is included: there the vacuum Kerr metric has a naked singularity, and here a regular fluid body takes its place.
 
 - The body is compact, a ball in the topological sense, and regular everywhere. The metric is C¹ across the surface, so there is no surface layer. There is no horizon, no ergoregion and no singularity.
 - The law is p = ε − ε_s with a constant ε_s > 0. The pressure p is positive inside and zero on the surface. Since 0 ≤ p < ε, the weak, strong and dominant energy conditions hold in the whole body.
@@ -21,8 +21,7 @@ For every a/M ≠ 0 and every sufficiently small M/R there is a body of perfect 
 | Result | Status | Where |
 |---|---|---|
 | The registered statement of PC-46 | **proved in Lean**, only the three standard axioms, accepted by the official checker | [submission/Solution.lean](submission/Solution.lean) |
-| Kerr sources with a = M for every mass below some M₀ > 0 (radius about 1), with p > 0 at every interior point | **proved in Lean**, same axioms: `kerrSource_family` | [materials/lean](materials/lean/README.md) |
-| Kerr sources for every a/M ≠ 0 at small M/R | written proof; the hardest step is proved twice, by different methods | [proof.md](materials/proof.md), [second_proof.md](materials/second_proof.md) |
+| Kerr sources for **every a/M ≠ 0**, for every mass below some M₀ > 0 that depends on a/M (radius about 1), with p > 0 at every interior point | **proved in Lean**, same axioms: `kerrSource_every_spin` and `kerrSource_every_spin_clauses`. Also a written proof, whose hardest step is proved twice, by different methods | [materials/lean_every_spin](materials/lean_every_spin/README.md), [proof.md](materials/proof.md), [second_proof.md](materials/second_proof.md) |
 | **Every** stationary, axisymmetric, reflection-symmetric vacuum field with M > 0, whatever its angular momentum and multipole moments, is the exact exterior of a perfect-fluid body with the same law, for every sufficiently large radius. The series of its Ernst potential on the axis must converge near infinity. | written proof with one interval computation | [every_exterior.md](materials/general/every_exterior.md), [general.md](materials/general/general.md) |
 | Without circulation: in two classes of weakly gravitating bodies with circular flow, rigid or differential, no body has a Kerr exterior of given a/M ≠ 0 if M/R is small enough | written proof | [converse.md](materials/converse/converse.md) |
 | Explicit numbers: M/R up to about 10⁻¹⁶ is small enough for a = M, and 10⁻¹⁰⁰ for 1/2 ≤ abs(a/M) ≤ 1 | written proof with computer assistance | [sharper_range.md](materials/explicit/sharper/sharper_range.md), [explicit.md](materials/explicit/explicit.md) |
@@ -41,11 +40,12 @@ The fourth row covers, for example, the Tomimatsu-Sato field with δ = 2, the st
 
 ## Check it yourself
 
-The Lean proof (needs `elan`; about 20 minutes on a free machine):
+The two Lean projects (need `elan`; about 20 to 30 minutes each on a free machine):
 
     cd materials/lean && lake exe cache get && lake build && lake env lean Check.lean
+    cd ../lean_every_spin && lake exe cache get && lake build && lake env lean Check.lean
 
-The last command prints the theorem and its axioms: `propext`, `Classical.choice`, `Quot.sound`. The formulas of the written proofs (Python 3 with mpmath, sympy, numpy, scipy, python-flint; about a minute in all):
+The first line is the registered statement (a = M), the second every a/M ≠ 0. `Check.lean` prints the theorems and their axioms: `propext`, `Classical.choice`, `Quot.sound`. The formulas of the written proofs (Python 3 with mpmath, sympy, numpy, scipy, python-flint; about a minute in all):
 
     cd materials && python3 verify.py && python3 check_second.py
     (cd converse && python3 check.py); (cd explicit && python3 check.py); (cd general && python3 verify_general.py)
@@ -53,11 +53,11 @@ The last command prints the theorem and its axioms: `propext`, `Classical.choice
 
 The programs in `explicit/` evaluate inequalities that the explicit bounds use. `general/every_exterior/dets.cpp`, which these commands do not run, evaluates by interval arithmetic a few signs that the theorem on general exteriors uses. The other programs are tests and prove nothing by themselves.
 
-**The run of the official checker.** `check.py` was unchanged and had its default limits. The run took 756 s and up to 12 GB of memory on an Apple M2 (Linux virtual machine, aarch64). The outer script of the task package stops after 600 s, so a slower machine or a cold start needs a longer limit. Three altered copies were rejected: one with `sorry` by the axiom check, and two with a changed lemma or a changed Einstein equation because the proof no longer compiles. In a separate small example a changed statement was rejected too. The record is in [check_output.txt](check_output.txt) and [materials/solution](materials/solution/README.md). Two further kernels, nanoda and con-ron, accepted the readable project ([record](materials/lean/kernels.txt)).
+**The run of the official checker.** `check.py` was unchanged and had its default limits. The run took 756 s and up to 12 GB of memory on an Apple M2 (Linux virtual machine, aarch64). A second run on the same computer, with other programs using much of the memory, was also accepted and took 1248 s. The outer script of the task package stops after 600 s, so a slower machine or a cold start needs a longer limit. Three altered copies were rejected: one with `sorry` by the axiom check, and two with a changed lemma or a changed Einstein equation because the proof no longer compiles. In a separate small example a changed statement was rejected too. The record is in [check_output.txt](check_output.txt) and [materials/solution](materials/solution/README.md). Two further kernels, nanoda and con-ron, accepted the readable project for a = M ([record](materials/lean/kernels.txt)), and nanoda accepted the one for every a/M ≠ 0 ([record](materials/lean_every_spin/kernels.txt)).
 
 ## What is not proved
 
-- Lean covers a = M. The rows marked "written proof" have not been refereed by a journal, and no outside expert has read them yet. Those on Kerr and on other exteriors share one set-up (Sections 2 to 6 of `proof.md`).
+- The rows marked only "written proof" have not been refereed by a journal, and no outside expert has read them yet. Those on Kerr and on other exteriors share one set-up (Sections 2 to 6 of `proof.md`).
 - The proofs hold for weak gravity. The bodies at the compactness of neutron stars are computed without error bounds.
 - The sound speed equals the speed of light, and the density jumps at the surface. The circulation can be steady because a perfect fluid has no viscosity; a stationary star of viscous, heat-conducting fluid has purely circular flow. These are exact solutions for a perfect fluid, as the problem asks, not models of real stars.
 - That the two classes without circulation contain rotating bodies is expected, not proved.

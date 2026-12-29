@@ -59,7 +59,11 @@ The task package is not included here, since its terms do not allow redistributi
 
 No other Lean job ran at the same time. The checker needed 756 s, of which compiling took roughly 530 s. The rest was the export and the check by the kernel. All processes together used at most 12.1 GB of private memory.
 
-The time limits are 1800 s in `check.py`, 900 s for the verifier in the task description, and 600 s in the outer script. Our time is below the first two and above the third. The file `problem.yaml` of the package also has a timeout entry of 300 s; we do not know which program uses it, and our time is above it too. No attempt has been made to shorten the time.
+The time limits are 1800 s in `check.py`, 900 s for the verifier in the task description, and 600 s in the outer script. Our time is below the first two and above the third. The file `problem.yaml` of the package also has a timeout entry of 300 s; we do not know which program uses it, and our time is above it too.
+
+The time depends on the state of the machine. On 29 December 2026 the checker accepted the same file again, but the run took 1248 s, because other programs held much of the memory. That is above the 900 s of the task description.
+
+We tried to shorten the time with a different order of the declarations. The checker accepted two such versions, in 804 s for the first and 785 s and 839 s for the second. They were not faster than 756 s, so the first file was kept.
 
 ## Controls
 

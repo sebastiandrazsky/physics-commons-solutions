@@ -35,7 +35,7 @@ The second main theorem is `KerrPerfectFluid.kerrSource_family` in the same file
 ## What it does not say
 
 - **Weak fields only.** M₀ is not given as a number. The size of the body stays near 1 while its mass is below M₀, so M/R is below M₀ up to a factor near 1. The proof uses M ≤ 1/100; this bound is not part of the theorem. Nothing is proved here about the compactness of real stars.
-- **Only a = M.** The family has equal mass and spin parameter. The written proof treats every ratio a/M ≠ 0 for small mass. That is not formalised.
+- **Only a = M.** The family has equal mass and spin parameter. The project in the folder `lean_every_spin` beside this one proves the same for every ratio a/M ≠ 0.
 - **No other sizes.** Multiplying a metric by a constant would give bodies of other sizes. This step is not formalised.
 - **No pure rotation.** The bodies have a flow in the planes through the axis. The registered statement allows this. Whether a body with purely circular flow exists is not decided here. That the streamlines in these planes are closed is not stated in Lean either.
 - **One law.** The slope of the law is 1, the largest value that is allowed. The density has the value ρₛ > 0 at the surface, so it does not go to zero there. The formula p = ρ − ρₛ is negative for densities below ρₛ. The registered statement allows this, and such densities do not occur in the body.

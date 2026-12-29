@@ -1,0 +1,16 @@
+lake build (in an empty build folder; compiled Mathlib v4.35.0 reused): exit 0, in 20 batches, 9212 jobs in the last one, 164 modules of this project
+
+lake env lean Check.lean:
+exists_regularKerrSource : ∃ s, s.IsKerrSource
+'exists_regularKerrSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+KerrPerfectFluid.kerrSource_every_spin_clauses : ∀ (j : ℝ),
+  j ≠ 0 → ∃ M0 > 0, ∀ (M : ℝ), 0 < M → M < M0 → ∃ s, KerrPerfectFluid.FamilyClauses j M s
+'KerrPerfectFluid.kerrSource_every_spin_clauses' depends on axioms: [propext, Classical.choice, Quot.sound]
+KerrPerfectFluid.kerrSource_every_spin : ∀ (j : ℝ),
+  j ≠ 0 → ∃ M0 > 0, ∀ (M : ℝ), 0 < M → M < M0 → ∃ s, s.IsKerrSource ∧ s.mass = M ∧ s.spin = j * M
+'KerrPerfectFluid.kerrSource_every_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+All 10121 constants of the project were searched, 8309 of them theorems: no sorry, no axiom of its own, no opaque, unsafe or
+partial definition, no implemented_by or extern. 1 auxiliary constants with the ending _unsafe_rec are made by the compiler for recursive definitions; no other constant uses them. No theorem uses an axiom other than propext, Classical.choice, Quot.sound.
+The conclusion of exists_regularKerrSource is, as a term, the proposition
+  ∃ s : KerrPerfectFluid.Source, s.IsKerrSource

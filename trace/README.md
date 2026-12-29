@@ -11,6 +11,7 @@
 | 12:07 | Lean: the registered statement follows from one statement on power-series coefficients |
 | 13:38 to 15:35 | Lean: proof of that statement, module by module; at 15:35 the registered theorem is proved and rebuilt from source |
 | 18:31 to 19:39 | exteriors other than Kerr: first a class of fields, then all with reflection symmetry |
+| 16:46 to 23:59 | Lean: the same theorem for every a/M ≠ 0, with a clean rebuild of all modules |
 | 20:59 to 21:13 | run of the official checker on the one-file proof: accepted |
 | 21:13 to 21:40 | three altered copies: rejected |
 

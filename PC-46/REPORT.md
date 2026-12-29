@@ -1,10 +1,10 @@
 # Report: the Kerr metric has a perfect-fluid source (PC-46)
 
-**A rotating body of perfect fluid can have exactly the Kerr metric outside it, if the fluid also circulates in the planes through its axis. With such a body the registered statement of PC-46 is proved in Lean, and the official checker accepted the proof (level A).**
+**A rotating body of perfect fluid can have exactly the Kerr metric outside it, if the fluid also circulates in the planes through its axis. This is proved in Lean for every a/M ≠ 0, and the official checker accepted the proof of the registered statement of PC-46 (level A).**
 
 **Result in one sentence.** For every a/M ≠ 0 and every sufficiently small M/R there is a compact, regular perfect-fluid body with rotation, meridional circulation and the law p = ε − ε_s whose exterior is exactly the Kerr metric.
 
-(M mass, a spin parameter, R radius, p pressure, ε energy density, ε_s > 0 a constant, G = c = 1.) For a = M, extreme Kerr, this is proved in Lean. For the other ratios, abs(a) > M included, the proof is written.
+(M mass, a spin parameter, R radius, p pressure, ε energy density, ε_s > 0 a constant, G = c = 1.) This is proved in Lean, abs(a) > M included.
 
 So, outside a large enough radius, the exact field of a rotating black hole is also the field of a weakly gravitating fluid body, and the field there cannot tell the two apart.
 
@@ -23,7 +23,7 @@ The first line tests formulas, in under a minute. The second checks the Lean pro
 
 ## Weakest point
 
-A reader may object that a fluid with circulation is not what was meant. The registered statement leaves room for it: it requires the flow to be tangent to the surface, which would hold automatically if the fluid only rotated. But bodies that only rotate are not covered by the theorem. A steady circulation also needs a fluid without viscosity. Everything beyond a = M rests on written proofs with one common set-up (Sections 2 to 6 of `proof.md`). They have not been refereed by a journal, and no outside expert has read them.
+A reader may object that a fluid with circulation is not what was meant. The registered statement leaves room for it: it requires the flow to be tangent to the surface, which would hold automatically if the fluid only rotated. But bodies that only rotate are not covered by the theorem. A steady circulation also needs a fluid without viscosity. The other exteriors, the results without circulation and the explicit numbers rest on written proofs. They have not been refereed by a journal, and no outside expert has read them.
 
 Not proved: anything at the compactness of real stars, existence with a sound speed below that of light, stability, and that every source of Kerr needs a circulation.
 

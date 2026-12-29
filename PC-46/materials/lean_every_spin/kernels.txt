@@ -1,0 +1,36 @@
+Second kernel (nanoda) on the compiled project in this folder (29 December 2026, Linux container, aarch64)
+export of KerrPerfectFluid.kerrSource_every_spin KerrPerfectFluid.kerrSource_every_spin_clauses exists_regularKerrSource: exit 0, 19665680 lines, 1048688082 bytes, sha256 1d43960ad115c3189af800ddd1a71f190075ec1289e8329030e132df680f6132, 60 s
+theorem KerrPerfectFluid.kerrSource_every_spin (j : Real) (hj : Ne j (OfNat.ofNat 0)) :
+  Exists
+    (fun (M0 : Real) =>
+    And (GT.gt M0 (OfNat.ofNat 0))
+      (forall (M : Real),
+      LT.lt (OfNat.ofNat 0) M → LT.lt M M0 → Exists
+        (fun (s : KerrPerfectFluid.Source) =>
+        And (KerrPerfectFluid.Source.IsKerrSource s)
+          (And (Eq (KerrPerfectFluid.Source.mass s) M) (Eq (KerrPerfectFluid.Source.spin s) (HMul.hMul j M)))))) :=
+  _
+
+theorem KerrPerfectFluid.kerrSource_every_spin_clauses (j : Real) (hj : Ne j (OfNat.ofNat 0)) :
+  Exists
+    (fun (M0 : Real) =>
+    And (GT.gt M0 (OfNat.ofNat 0))
+      (forall (M : Real),
+      LT.lt (OfNat.ofNat 0) M → LT.lt M M0 → Exists
+        (fun (s : KerrPerfectFluid.Source) => KerrPerfectFluid.FamilyClauses j M s))) :=
+  _
+
+theorem exists_regularKerrSource :
+  Exists (fun (s : KerrPerfectFluid.Source) => KerrPerfectFluid.Source.IsKerrSource s) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 74552 declarations with no errors
+
+nanoda exit 0, 79 s
+finished
