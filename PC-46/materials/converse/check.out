@@ -1,0 +1,75 @@
+PART 1
+[PASS] R(n,n) alpha = Lap3 nu + dnu.dlnB - (1/2)w^2B^2e^{-4nu}|dom|^2: error 6.51e-42, control 0.00931
+[PASS] alpha(R^t_t+R^phi_phi) = -Lap4 B/B: error 1.1e-41, control 0.233
+[PASS] alpha R(n,e_phi) = (1/2) w B e^{-2nu}(Lap5 om + dln(B^3e^{-4nu}).dom) up to sign: error 0.0, control 0.233
+   sign of R(n,e_phi) relative to that expression: +
+[PASS] alpha G(e_phi,e_phi) = Lap2 zeta - (3/4)w^2B^2e^{-4nu}|dom|^2 + |dnu|^2: error 7.82e-41, control 0.0159
+   V at the test point: 1.1889
+[PASS] div(B d ln V)/B = 2 alpha R(xi,xi)/V - V^2(wB)^{-2}|d(g_tphi/V)|^2: error 1.18e-41, control 0.271
+[PASS] (u.xi)^2/V = (1-X^2om^2+X^2 Om om)^2/((1-v^2)(1-X^2om^2)): error 0.0, control 0.0291
+[PASS] Lap3 of -(1+r^2)^{-1/2} = 3(1+r^2)^{-5/2}: error 0.0, control 0.245
+[PASS] -a = -dnu + [La^2 X dX - X^2 La dom]/(1-v^2), component w: error 0.0, control 0.0397
+[PASS] -a = -dnu + [La^2 X dX - X^2 La dom]/(1-v^2), component z: error 0.0, control 0.00605
+[PASS] (3.6b) right side of (3.6) = d ln u^t - u^t u_phi dOm, component w: error 0.0, control 0.04
+[PASS] (3.6b) right side of (3.6) = d ln u^t - u^t u_phi dOm, component z: error 0.0, control 0.00611
+[PASS] u^t e^nu = (1-v^2)^{-1/2} normalisation u.u=-1: error 0.0, control 0.00498
+[PASS] Kerr solves the four vacuum equations: error 2.78e-42, control 0.00216
+[PASS] flux of w^2B^3e^{-4nu} d om through a sphere = -16 pi J: error 5.44e-22, control 0.333
+[PASS] (4.7) flux through a displaced sphere around the centre = 4 pi M: error 0.0, control 1.0
+[PASS] (4.7) flux through a sphere without the centre = 0 (control: the sphere around it): error 3.02e-23, control 1.0
+[PASS] (4.7) the dragging term is needed: error 0.0, control 0.012
+[PASS] d_theta nu_K/M = O(a^2 r^-3) (ratios a, r): error 7.5e-5, control 1.0
+[PASS] d_theta zeta_K = O(a^2 r^-2) (ratios a, r): error 1.09e-6, control 1.0
+[PASS] D nu = (d_theta nu_K)(F) + dnu_K(F)[iE]: error 1.62e-30, control 0.00498
+[PASS] D zeta = (d_theta zeta_K)(F)+dzeta_K(F)[iE]-Im(E'/F'): error 0.0, control 0.962
+[PASS] M=0: nu_K=0 and zeta_K(F)+ln|F'|=0: error 3.07e-31, control -0.00163
+[PASS] Maclaurin e=0.3: -Q = int m (w xz + x^2z^2 Omega^2): error 6.0e-31, control 0.439
+[PASS] Maclaurin e=0.3: int rho w^2 Omega^2 = int m(-zPhi_z)w^2 Omega^2: error 5.05e-32, control 0.0282
+   -Q=0.0719253 >= T/A=0.0280733: True;  w/(xz)=0.23857>0
+[PASS] Maclaurin e=0.8: -Q = int m (w xz + x^2z^2 Omega^2): error 7.66e-32, control 0.541
+[PASS] Maclaurin e=0.8: int rho w^2 Omega^2 = int m(-zPhi_z)w^2 Omega^2: error 8.6e-32, control 0.29
+   -Q=0.321699 >= T/A=0.0959088: True;  w/(xz)=2.6859>0
+[PASS] slow rotation: (-MQ/J^2)(M/R) = 25/8: error 3.21e-7, control 0.429
+[PASS] (1.2a) spheroid c=.6: T^2/P = T/A, A exact: error 3.55e-15, control 0.449
+[PASS] (2.7) sharp-edged body: error 0.0, control 0.5
+   sharp-edged body: min S=1.100, min w/(xz)=5.262, -Q=0.14294 >= T^2/P=0.02312, -MQ/J^2=1.0046 >= MT/(2IP)=0.1622: True
+   spheroid c=.6: min S=1.141, min w/(xz)=2.686, -Q=0.32170 >= T^2/P=0.09591, -MQ/J^2=0.7012 >= MT/(2IP)=0.2091: True
+   control, prolate c=1.3: S=-1.049, -Q=-0.7515 < T^2/P=-0.3412, (1.2a) fails as it must: True
+[PASS] edge: growth of -Phi_z/z per decade 4.064, formula 4.063 (control: spheroid): error 8.52e-5, control 1.0
+[PASS] slow rotation, n=1 polytrope, Omega^2(0.3)=1.000: -Q = int m0(w xz+x^2z^2Om^2): error 5.1e-13, control 0.458
+[PASS]    Green identity with chi Y: error 3.39e-13, control 2.0
+   chi>0, chi/U increasing, w>=0, Q<0: True
+[PASS] slow rotation, n=1 polytrope, Omega^2(0.3)=0.128: -Q = int m0(w xz+x^2z^2Om^2): error 2.25e-13, control 0.497
+[PASS]    Green identity with chi Y: error 6.06e-13, control 2.0
+   chi>0, chi/U increasing, w>=0, Q<0: True
+[PASS] slow rotation, law with density jump, Omega^2(0.3)=1.000: -Q = int m0(w xz+x^2z^2Om^2): error 6.5e-13, control 0.535
+[PASS]    Green identity with chi Y: error 4.71e-13, control 2.0
+   chi>0, chi/U increasing, w>=0, Q<0: True
+[PASS] slow rotation, law with density jump, Omega^2(0.3)=0.128: -Q = int m0(w xz+x^2z^2Om^2): error 2.13e-13, control 0.545
+[PASS]    Green identity with chi Y: error 5.97e-13, control 2.0
+   chi>0, chi/U increasing, w>=0, Q<0: True
+[PASS] annulus: ||E'||^2 = 2||Im E'||^2: error 0.0, control 0.333
+[PASS] (5.5) on a ball with density jump: error 3.13e-17, control 0.222
+PART 1 ALL PASS 50
+PART 2
+PASS (D2.2) lapse: residual 7.40e-32, control 5.96e-03
+PASS (D2.3) dragging: residual -4.93e-32, control -6.33e-03
+PASS (D2.4) q: residual 1.97e-31, control 1.25e-01
+PASS (D2.5) A: residual 2.34e-31, control 6.81e-03
+PASS (D2.6) acceleration w: residual 0.00e+00, control 1.77e-02
+PASS (D2.6) acceleration z: residual 0.00e+00, control 1.77e-02
+PASS (E1) flux form: residual 1.23e-31, control 6.33e-03
+PASS Kerr g_phiphi>0 for M>=0, r>0: min of g_phiphi/((r^2+a^2) sin^2)=1.000, control M<0: -6.00e+03
+PASS commutator identity (D5.3)
+PASS (D3.2) Weyl radius: residual 2.22e-16, control 9.67e-03
+     |d_theta nu|/(e(e^2+al^2)) for al=e^(1/2): [0.564 0.695 0.744 0.76  0.765]  control /e^3: ['6e+00', '2e+01', '8e+01', '2e+02', '8e+02']
+PASS Lemma D2 scaling
+PASS Lemma D7 chain rule: residual 5.99e-15, control -2.69e-02
+PASS (D5.6): residual -6.05e-10, control -1.16e-02
+     A1*2+A3 = 2.000000000000001 (must be 2)
+PASS (D5.4) Maclaurin, e=0: residual 9.50e-15, control 5.00e-02
+PASS nearly spherical limit 25/8: residual -4.02e-03, control -7.41e-01
+PASS phi>=yz: min f=1.000000, f(0)=3.2373
+     control, potential not of the form rho'(h) of a star: min f=-1.249 (must be <1)
+PART 2 ALL PASS
+ALL PASS

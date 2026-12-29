@@ -1,0 +1,24 @@
+control: 1 added to coefficient no. 700 of X
+prime 2305842009213693919  w-node 5 (w=-8) done, points 4914000, nonzero residuals 77550994, 7 s
+  REJECTED A1         nonzero at 3651480 of 4914000 points
+  REJECTED A2^t       nonzero at 3566712 of 4914000 points
+  REJECTED A2^p       nonzero at 3620804 of 4914000 points
+  REJECTED A2^s       nonzero at 3620784 of 4914000 points
+  REJECTED A3_t^t     nonzero at 3651476 of 4914000 points
+  REJECTED A3_p^p     nonzero at 3651476 of 4914000 points
+  REJECTED A3_s^s     nonzero at 3651476 of 4914000 points
+  REJECTED A4         nonzero at 3566712 of 4914000 points
+  REJECTED A5         nonzero at 3651480 of 4914000 points
+  REJECTED Max^t      nonzero at 3840480 of 4914000 points
+  REJECTED Max^p      nonzero at 3908100 of 4914000 points
+  REJECTED Max^s      nonzero at 3908100 of 4914000 points
+  REJECTED Ein_t^p    nonzero at 3881621 of 4914000 points
+  REJECTED Ein_t^s    nonzero at 3881621 of 4914000 points
+  REJECTED Ein_p^p    nonzero at 3651480 of 4914000 points
+  REJECTED Ein_p^s    nonzero at 3620808 of 4914000 points
+  REJECTED Ein_s^p    nonzero at 3620808 of 4914000 points
+  REJECTED Ein_s^s    nonzero at 3651480 of 4914000 points
+  REJECTED Ein_uv     nonzero at 3651476 of 4914000 points
+  REJECTED Ein_uu-vv  nonzero at 3651476 of 4914000 points
+  REJECTED Ein_uu+vv  nonzero at 3651144 of 4914000 points
+RESULT prime 2305842009213693919 w-nodes [5,6) of 27, m-nodes 24, sigma 1: FAIL

@@ -1,0 +1,67 @@
+1. kappa_* and the leading state (40 digits, power series of the radial problem; no error bounds)
+   lambda = 5.7634591968945497914   kappa_* = 25/7-50/lambda^2 = 2.0661961689937909175
+   X_0^2 = 2(kappa_* j^2-q) for five pairs (j,q)                            ok
+   control: Kerr value j^2 kept in row 11, disagreement 0.27                ok
+   Tomimatsu-Sato 2: condition (1.3) is |J|/M^2 > 0.435822545703482
+2. Lemma 3.1 (EXACT, all degrees n1,n2 <= 14)
+   0 <= B_q <= 6 n1 n2; largest B_q/(n1 n2) = 6                             ok
+   (a): 2(N+1)/(N(N+1)-l(l+1)) <= 1 for l <= N-2                            ok
+3. Exterior fields from axis data by the recursion for (3.1), against closed forms (FLOAT, 12 points, e=0.1)
+   Kerr: U, omega, k agree to 2e-16                                         ok
+   Tomimatsu-Sato 2: xi, k agree to 2e-16                                   ok
+   stationary q-metric: xi off the axis agrees with (1.5) to 1e-16          ok
+4. Stationary q-metric, formula (1.5)
+   EXACT: (1.5) solves the Ernst equation identically in x,y,d,alpha        ok
+   EXACT, control: (7)-(9) of arXiv:1510.04155 as printed fails already at d=0 ok
+   EXACT: m_0..m_3 of (1.5) equal the printed moments (13)-(16)             ok
+   EXACT: -M M_2/J^2 = 1 and its d-derivative = 2 sigma^3/(3 a^2 m) at d=0  ok
+   -M M_2/J^2 for a/m and d; the range of d around 0 with M>0, J/a>0 and (1.3), scanned in steps of 0.001 (FLOAT)
+     a/m=0.10   d=-0.1: -6.889 d=0.01: 1.647 d=0.1: 6.798 d=0.3: 15.983   range -0.502 < d < 0.016
+     a/m=0.30   d=-0.1: 0.233 d=0.01: 1.063 d=0.1: 1.571 d=0.3: 2.489   range -0.524 < d < 0.203
+     a/m=0.50   d=-0.1: 0.797 d=0.01: 1.017 d=0.1: 1.156 d=0.3: 1.414   range -0.577 < d < 0.827
+     a/m=0.70   d=-0.1: 0.943 d=0.01: 1.005 d=0.1: 1.045 d=0.3: 1.126   range -0.700 < d < 2.054
+     a/m=0.90   d=-0.1: 0.993 d=0.01: 1.001 d=0.1: 1.007 d=0.3: 1.019   range -1.147 < d < 5.224
+     a/m=0.99   d=-0.1: 1.000 d=0.01: 1.000 d=0.1: 1.000 d=0.3: 1.001   range -3.544 < d < 18.773
+5. Rows 7 to 12 of the exact problem at Xi_0(j,q), exact exterior, 6 real and 3 complex points of S (FLOAT)
+   Kerr, q=0.64                                 e=0.01   8.8e-04 1.7e-02 6.7e-02 1.7e-02 7.0e-02 1.1e-01
+                                                e=0.0025 5.5e-05 4.0e-03 1.6e-02 4.3e-03 1.7e-02 2.8e-02
+   tends to 0 (order e)                                                     ok
+   Tomimatsu-Sato 2, q=0.73                     e=0.01   1.9e-03 1.7e-02 6.8e-02 1.8e-02 7.1e-02 1.0e-01
+                                                e=0.0025 1.2e-04 4.1e-03 1.6e-02 4.3e-03 1.7e-02 2.7e-02
+   tends to 0 (order e)                                                     ok
+   stationary q-metric, j=0.5436 q=0.3449       e=0.01   6.7e-04 1.1e-02 4.5e-02 8.2e-03 3.3e-02 4.7e-02
+                                                e=0.0025 4.2e-05 2.7e-03 1.1e-02 2.0e-03 8.0e-03 1.2e-02
+   tends to 0 (order e)                                                     ok
+   control: Tomimatsu-Sato exterior, Kerr state e=0.01   1.1e-03 1.7e-02 6.8e-02 3.1e-01 9.0e-01 1.1e-01
+                                                e=0.0025 6.6e-05 4.1e-03 1.6e-02 3.2e-01 9.5e-01 2.8e-02
+   control: does not tend to 0                                              ok
+   control: Tomimatsu-Sato exterior, slip of Kerr e=0.01   1.9e-03 1.7e-02 6.8e-02 1.8e-02 7.1e-02 5.9e-01
+                                                e=0.0025 1.2e-04 4.1e-03 1.6e-02 4.3e-03 1.7e-02 5.2e-01
+   control: does not tend to 0                                              ok
+   control: octupole of full size 0.3 i e^2     e=0.01   1.3e-02 3.8e+00 1.9e+01 1.4e-01 9.6e-01 1.2e-01
+                                                e=0.0025 7.9e-04 3.8e+00 1.9e+01 3.6e-02 2.5e-01 3.1e-02
+   control: does not tend to 0                                              ok
+6. Full nonlinear problem solved by Newton with harmonics l<=4 and degree 11 in rho (FLOAT). Theta=0 is not imposed; it and the angular momentum are tests
+   exterior                                e       residual  Theta/e^2  mean X^2  min p>0  J_fluid/J
+   prolate, j=0.8, q=-1                   0.0100  7e-06     4e-06      4.4474    True     1.000002
+   prolate, j=0.8, q=-1                   0.0050  8e-07     3e-07      4.5138    True     1.000000
+   prolate, j=0.8, q=-1                   0.0025  2e-07     2e-08      4.5571    True     1.000000
+   X^2 at e=0 by quadratic extrapolation in e^(1/2): 4.6489, (5.2): 4.6447  ok
+   residual and Theta/e^2 below 1e-4, p>0, J_fluid=J to 1e-4                ok
+   Tomimatsu-Sato 2, j=0.8                0.0100  2e-07     1e-08      1.0518    True     1.000002
+   Tomimatsu-Sato 2, j=0.8                0.0050  3e-07     2e-08      1.1020    True     1.000000
+   Tomimatsu-Sato 2, j=0.8                0.0025  2e-07     1e-08      1.1322    True     1.000000
+   X^2 at e=0 by quadratic extrapolation in e^(1/2): 1.1866, (5.2): 1.1847  ok
+   residual and Theta/e^2 below 1e-4, p>0, J_fluid=J to 1e-4                ok
+   stationary q-metric, d=0.15            0.0100  2e-07     1e-08      0.4706    True     1.000001
+   stationary q-metric, d=0.15            0.0050  2e-07     9e-09      0.4937    True     1.000000
+   stationary q-metric, d=0.15            0.0025  1e-07     5e-09      0.5075    True     1.000000
+   X^2 at e=0 by quadratic extrapolation in e^(1/2): 0.5324, (5.2): 0.5315  ok
+   residual and Theta/e^2 below 1e-4, p>0, J_fluid=J to 1e-4                ok
+   control: k_e not vacuum                0.0100  7e-06     5e-02      4.5034    True     1.000002
+   control: Theta/e^2 is not small                                          ok
+   control: omega_e not vacuum            0.0100  7e-06     1e-05      4.5552    True     1.021663
+   control: angular momentum is wrong                                       ok
+   control: q=1.6 > kappa_* j^2=1.32      0.0100  6e-01     0e+00      0.0000    False     0.000000
+   control: Newton does not converge; smallest residual seen 6.2e-01        ok
+ALL CHECKS PASSED

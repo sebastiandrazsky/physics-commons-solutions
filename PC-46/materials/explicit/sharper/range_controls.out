@@ -1,0 +1,16 @@
+accepted parameters: all conditions hold: True
+CONTROL nu=1e-6                                                 fails: (D4)
+CONTROL R0=1e9                                                  fails: (C2) (D4)
+CONTROL c0=1e-5                                                 fails: (D7) (C1)
+CONTROL hc=1e6                                                  fails: (D6)
+CONTROL ck=1e-5                                                 fails: (C2) (C7) (D4)
+CONTROL j_0 divided by 50                                       fails: (D6)
+CONTROL F_3 times 3000                                          fails: (C6) (D4)
+CONTROL residual 1e-15 of row (1) at order mu^2                 fails: (D8)
+CONTROL chi^(k), harmonic 0, times 1e4 in the path estimate     fails: (D2) (D3) (C2) (C6) (D4)
+CONTROL residual of the orders 1, 2: 5e-29; one coefficient of chi^(1) changed by 1e-9: 6e+05; H^(2)_0 changed by 1e-9: 2e-09
+MARGIN  nu=3.1623e-8 (e=1e-15)                                  holds
+MARGIN  100 C_S                                                 holds
+MARGIN  all bounds of step times 1.1, h_chi=1e6, c_0=1e-8       holds
+MARGIN  all bounds of step times 1.1, accepted parameters       fails: (D6)
+ALL CONTROLS FAIL AS THEY MUST: True

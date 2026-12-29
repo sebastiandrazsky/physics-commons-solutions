@@ -1,0 +1,43 @@
+Section 3: all assertions of prof.py hold
+conditions (C1)-(C17), a/M=1/2 and 1; control nu_0=1e-45     holds: True  control holds: False 
+the same for all a/M in [1/2,1]; control R_0=2e16            holds: True  control holds: False 
+   largest admissible e_* on [1/2,1]: 10^-91.76
+the same for all a/M in [1/2,1] at e=1e-92; control e=1e-90  holds: True  control holds: False 
+the same, a/M=1; control rho_b=0.007                         holds: True  control holds: False 
+margin: C_M times 25, C_S times 100; control C_S times 150   holds: True  control holds: False 
+Lemma 10.1 (iii): e^(1/36)(22.5/e)^(5/2)<=203; control 202   holds: True  control holds: False 
+consts.py = consts2.py, 161 numbers; control 4 planted errors holds: True  control holds: False 
+   every number in consts.py changed once: 448 changes, 432 noticed, not noticed (line, number): [(38, 1), (49, 1), (49, 2), (55, 120), (56, 2), (56, 121), (80, '0.9'), (118, 1), (118, 1), (118, 1), (118, 1), (118, 1), (118, 1), (129, 4), (130, 2), (151, 2)]
+rows.py = [B 4.4], [B 2.5], exact identities (6)             holds: True  control holds: False 
+Lemma 2.1, exact, j a symbol (6+6 rows)                      holds: True  control holds: False 
+X0 Lemma 2.1 exactly, a/M=1/2      value  0.0e+00  control  1.0e+00 ok
+X1 Lemma 2.1 exactly, a/M=1        value  0.0e+00  control  1.0e+00 ok
+X2 Lemma 2.1 exactly, a/M=3/4      value  0.0e+00  control  1.0e+00 ok
+E1 interior rows = [B 4.4]         value  1.1e-57  control  1.7e-06 ok
+E2 h*(1/z)=h*(z)                   value  6.4e-62  control  5.4e-01 ok
+E3 surface rows, a/M=1/2           value  7.8e-61  control  3.6e-09 ok
+E3 surface rows, a/M=1             value  1.9e-60  control  4.9e-09 ok
+E5 arguments on S, |z|/(10 e)      value  2.0e-01  control  1.6e+02 ok
+E4 pressure formula                value  1.1e-63  control  9.0e-03 ok
+T0 (1.2) flat, nu=0                value  1.1e-40  control  4.5e+00 ok
+T1 (4.2),(4.3), nu=0               value  6.5e-19  control  9.6e-02 ok
+T0 (1.2) flat, nu=0.5              value  1.1e-40  control  4.5e+00 ok
+T1 (4.2),(4.3), nu=0.5             value  7.2e-19  control  9.6e-02 ok
+T0 (1.2) flat, nu=1                value  1.1e-40  control  4.5e+00 ok
+T1 (4.2),(4.3), nu=1               value  1.1e-18  control  9.6e-02 ok
+T0 (1.2) flat, nu=1.5              value  1.1e-40  control  4.5e+00 ok
+T1 (4.2),(4.3), nu=1.5             value  1.6e-18  control  9.6e-02 ok
+T2 (4.4)                           value  3.3e-16  control  5.4e+01 ok
+T3 base state, a/M=0.5             value  9.7e-17  control  1.0e-03 ok
+T3 base state, a/M=1.0             value  1.9e-16  control  1.0e-03 ok
+T6 (7.2),(7.3), n=0                value  1.2e-09  control  5.1e-03 ok
+T6 (7.2),(7.3), n=2                value  1.1e-11  control  8.3e-03 ok
+T7 rows (S1),(S2) solved, trial 0  value  9.5e-60  control  1.3e-02 ok
+T7 rows (S1),(S2) solved, trial 1  value  1.6e-58  control  6.3e-03 ok
+T7 rows (S1),(S2) solved, trial 2  value  3.9e-56  control  4.1e-03 ok
+T7 rows (S1),(S2) solved, trial 3  value  1.4e-54  control  3.1e-03 ok
+T8 Lemma 10.1 (ii), n=60           value  0.0e+00  control  2.7e+00 ok
+T7 size/bound, ||E||               value  4.4e-04 (must be <=1; no control) ok
+T7 size/bound, ||beta||            value  8.8e-04 (must be <=1; no control) ok
+T7 size/bound, V_chi               value  9.3e-11 (must be <=1; no control) ok
+all checks passed

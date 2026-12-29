@@ -1,0 +1,3 @@
+FAIL  (C) conformal factor: P(u,v) = const * D H(x,y)
+RESULT: FAIL (stopped)
+time="2026-12-28T13:20:00+01:00" level=fatal msg="exec failed with exit code 1"

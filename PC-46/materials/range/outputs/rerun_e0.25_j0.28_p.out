@@ -1,0 +1,24 @@
+e 0.001  resolution (14, 4, 5)  residual norm 3.0e-13  9 s
+e 0.002  resolution (14, 4, 5)  residual norm 5.9e-13  15 s
+e 0.0036  resolution (14, 4, 5)  residual norm 9.8e-13  21 s
+e 0.00616  resolution (14, 4, 5)  residual norm 1.2e-12  28 s
+e 0.010256  resolution (14, 4, 5)  residual norm 1.3e-12  34 s
+e 0.01681  resolution (14, 4, 5)  residual norm 5.8e-12  39 s
+e 0.027296  resolution (14, 4, 5)  residual norm 8.1e-11  44 s
+e 0.044073  resolution (16, 5, 6)  residual norm 1.1e-11  53 s
+e 0.069073  resolution (16, 5, 6)  residual norm 5.6e-11  61 s
+e 0.094073  resolution (18, 6, 7)  residual norm 2.5e-12  73 s
+e 0.119073  resolution (18, 6, 7)  residual norm 1.2e-11  81 s
+e 0.144073  resolution (18, 6, 7)  residual norm 4.3e-11  90 s
+e 0.169073  resolution (20, 7, 8)  residual norm 4.3e-12  105 s
+e 0.194073  resolution (20, 7, 8)  residual norm 1.2e-11  123 s
+e 0.219073  resolution (20, 7, 8)  residual norm 2.9e-11  139 s
+e 0.244073  resolution (20, 7, 8)  residual norm 6.7e-11  157 s
+e 0.25  resolution (20, 7, 8)  residual norm 8.1e-11  169 s
+final  resolution (18, 6, 7)  residual norm 1.8e-09  condition number 3.8e+06  176 s
+final  resolution (22, 8, 9)  residual norm 3.1e-12  condition number 5.4e+07  187 s
+final  resolution (26, 10, 11)  residual norm 4.3e-15  condition number 1.3e+09  203 s
+written: new_star.txt
+comparison with star_e0.25_j0.28_p_26_10_11.txt
+  tau -8.951e-20  sig2 1.139e-19 (differences)
+  largest difference on 442 points: p/eps_s 1.2e-19, -g_tt 2.9e-21, lapse 1.5e-21, speed 3.2e-19

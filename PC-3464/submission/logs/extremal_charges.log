@@ -1,0 +1,7 @@
+PASS  (a) branch A at (t,b,y)=(2,1/3,1/2): Jacobian = -4.39726e-07, not zero
+PASS  (a) branch B at (t,b,y)=(2,1/3,1/4): Jacobian = -4.92723e-06, not zero
+PASS  (a) branch C at (p,b,s)=(3/4,1/5,2): Jacobian = 0.0355446, not zero
+PASS  (a) branch C at (p,b,s)=(1,0,2): Jacobian = 0.0395508, not zero
+PASS  (b) A ring (t,b,y)=(29/8,-17/20,-16/25) and C ring near (p,b,s)=(1.56391078,-0.98006688,37.93520916): same Q^2/D^4, J_S1/D^3, J_S2 Q/D^5; M/D^2 = 1.32877 and 1.31153
+PASS  (b) A ring (t,b,y)=(27/10,-79/100,-43/50) and C ring near (p,b,s)=(1.21451966,0.87434917,14.66552795): same Q^2/D^4, J_S1/D^3, J_S2 Q/D^5; M/D^2 = 3.17638 and 3.04900
+RESULT extremal_charges: PASS (6 checks)

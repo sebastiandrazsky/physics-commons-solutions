@@ -1,0 +1,12 @@
+PASS  (C) conformal factor: P(u,v) = const * D H(x,y)
+PASS  tau1,tau2,p_phi,p_psi at m=0 agree with the printed formulas
+PASS  (A) inverse angular block = const * ST block (three components)
+PASS  (B) determinant of that block = const * g(u)g(v)H(x,y)H(y,x)
+PASS  (D) rotation one-form, both components, same constant
+PASS  (F) A_T
+PASS  (F) A_phi and A_psi up to constants
+PASS  (G) g_TT
+PASS  (G) scale of the angles (period 2 pi) with the stated L'^2/l^2
+PASS  (G) scale of the conformal factor
+PASS  (G) scale of the time coordinate
+RESULT special_st: PASS (11 checks)

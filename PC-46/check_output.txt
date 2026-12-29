@@ -1,0 +1,17 @@
+Official checker of PC-46 (check.py of the task package, unchanged, default limits, called directly) on submission/Solution.lean
+sandbox: real bubblewrap, works
+sha256 check.py 056ced3d95af2764 Challenge 0df744f8b80dc748 Solution 82184aeca7c7e070
+memory available at the start: 12.8 GB
+{"valid": true, "level": "A", "milestone": "L4", "score": 1, "message": "accepted 1/1: ['exists_regularKerrSource']; time all:756s"}
+
+Controls: altered copies of the same file, same command
+-- a factor 2 added in the statement of the lemma norm_laws
+{"valid": false, "level": null, "milestone": null, "score": null, "message": "accepted 0/1: []; time all:492s; rejected ['exists_regularKerrSource']; first rejection [exists_regularKerrSource]: error: Solution.lean:797:1: unsolved goals | error: Solution.lean:819:26: unsolved goals | error: build failed"}
+-- 8 pi replaced by 4 pi in Einstein's equation
+{"valid": false, "level": null, "milestone": null, "score": null, "message": "accepted 0/1: []; time all:481s; rejected ['exists_regularKerrSource']; first rejection [exists_regularKerrSource]: error: Solution.lean:28954:6: unsolved goals | error: build failed"}
+-- the proof of the lemma b_bs replaced by sorry
+{"valid": false, "level": null, "milestone": null, "score": null, "message": "accepted 0/1: []; time all:654s; rejected ['exists_regularKerrSource']; first rejection [exists_regularKerrSource]: error: Illegal axiom detected: 'sorryAx'"}
+
+Axioms, printed by materials/lean/Check.lean
+'exists_regularKerrSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KerrPerfectFluid.kerrSource_family' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+sandbox: real bubblewrap, works
+sha256 check.py 056ced3d95af2764 Challenge 0df744f8b80dc748 Solution 82184aeca7c7e070
+memory available at the start: 12.8 GB
+{"valid": true, "level": "A", "milestone": "L4", "score": 1, "message": "accepted 1/1: ['exists_regularKerrSource']; time all:756s"}

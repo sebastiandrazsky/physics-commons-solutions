@@ -1,0 +1,8 @@
+PASS  A: (t-1)M, (t-1)Q, (t-1)J_S2, (t-1)^2 J_S1, D have finite limits that are not identically zero
+PASS  A: (5.13) mass relation
+PASS  A: (5.13) J2+(3/2) Q3 D
+PASS  B: (t-1)M, (t-1)Q, (t-1)J_S2, (t-1)^2 J_S1, D have finite limits that are not identically zero
+PASS  B: (5.13) mass relation
+PASS  B: (5.13) J2+(3/2) Q3 D
+PASS  B: at y=0 the area law is (A_H/A_c)^2 = Y^2-1, Y^2 = -J1 D/(3 Q3^2) = ((1+b^2)/(2b))^2
+RESULT thinlimit: PASS (7 checks)

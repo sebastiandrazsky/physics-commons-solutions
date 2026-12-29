@@ -1,0 +1,14 @@
+star_e0.45_j0.3_m_26_10_11.txt
+  e = 0.45, a/M = 0.3, branch -, M/R = 0.299875
+  Einstein residual /(8 pi eps_s)     largest 9.9e-07 at r = 1, theta = 1.042;  r <= 0.95: 1.8e-08;  r <= 0.8: 1.7e-09
+  fluid from the metric alone         (G-8 pi p)(G+8 pi eps): 2.9e-07;  eps-p = eps_s up to 5.9e-07;  p, eps against the file 4.4e-07
+  four-velocity timelike and future   True;  Lorentzian signature True
+  jump of the fundamental forms       first 7.7e-12, second 4.1e-10  (size of the second 0.95)
+  control, a changed by 1e-4          second form 7.9e-06
+  control, M changed by 1e-4          second form 9.2e-05
+  control, L 1 changed by 1e-4        residual for 0.6 <= r <= 0.95: 3.8e-05 instead of 1.8e-08
+  M and a fitted to the surface       relative errors 1.5e-11, -6.4e-10;   Komar integrals of M and J: -7.7e-18, 5.8e-20
+  pressure / eps_s                    centre 0.385051, largest 0.385051, on the surface 4.2e-15, smallest p/(eps_s e (1-r^2)) 0.5186
+  largest speed                       0.4228 at r = 0.0001;  smallest eps/eps_s 1.000047
+  smallest -g_tt 0.1856, lapse 0.4308, r_BL/M on the surface 3.306;  axis defect 6.2e-14
+  stream function                     one sign in the whole body

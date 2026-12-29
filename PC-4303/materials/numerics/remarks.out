@@ -1,0 +1,23 @@
+  n=1.0 N=20: H = -193.63982
+  n=1.0 N=21: H = -194.90302
+  n=1.0 N=22: H = -195.31409
+  n=1.0 N=23: H = -194.90154
+  n=1.0 N=24: H = -193.77220
+  n=1.0 N=25: H = -191.76405
+n=1.0: best N = 22, volume = 19.74, surplus/n = 2.261
+  n=1.5 N=67: H = -1351.38508
+  n=1.5 N=68: H = -1352.80278
+  n=1.5 N=69: H = -1353.70602
+  n=1.5 N=70: H = -1353.98676
+  n=1.5 N=71: H = -1353.74964
+  n=1.5 N=72: H = -1352.93851
+  n=1.5 N=73: H = -1351.60596
+  n=1.5 N=74: H = -1349.71994
+n=1.5: best N = 70, volume = 66.62, surplus/n = 2.253
+spacing 1.5, k=1: best energy with k charges minus energy of the line -1.8e-15; window for mu [0.0000, 1.3920] not empty
+spacing 1.5, k=2: best energy with k charges minus energy of the line -6.7e-14; window for mu [0.1516, 1.2125] not empty
+spacing 1.5, k=3: best energy with k charges minus energy of the line -5.2e-13; window for mu [0.2402, 1.1121] not empty
+spacing 1.5, k=4: best energy with k charges minus energy of the line -2.1e-12; window for mu [0.2997, 1.0466] not empty
+spacing 2.0, k=1: best energy with k charges minus energy of the line -8.9e-16; window for mu [0.0000, 1.0440] not empty
+spacing 2.0, k=2: best energy with k charges minus energy of the line -5.1e-14; window for mu [0.1137, 0.9094] not empty
+spacing 2.0, k=3: best energy with k charges minus energy of the line -4.0e-13; window for mu [0.1802, 0.8341] not empty

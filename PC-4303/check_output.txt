@@ -1,0 +1,32 @@
+PC-4303: checks of the Lean project in submission/lean
+(the problem has no official checking program and no registered Lean theorem;
+ the formal statement is Jellium.FinalStatement in Jellium/FinalDefs.lean)
+
+1. lake build in a fresh folder
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+Build completed successfully (9101 jobs).
+modules of this project built: 53, uses of sorry: 0
+
+2. Statement and axioms (#check, #print axioms)
+Jellium.final_theorem : Jellium.FinalStatement
+'Jellium.final_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+3. The compiled proof, exported with everything it uses and checked from an empty environment by five programs
+export exit 0, 8963954 lines, sha256 d4c4e20f593b832866af5301133b839415c1a50f453df651af6aaf6b2892f22c
+Checked 62966 declarations with no errors
+real theorem: nanoda exit 0
+real theorem: con-ron exit 0: con-ron: accepted 60729 declarations (--verified)
+real theorem: con-leche exit 0: con-leche: accepted 60729 declarations (--verified)
+real theorem: leanchecker exit 0: Lean default kernel accepts the solution
+real theorem: lean4lean exit 0: checked 60726 declarations
+leanchecker Jellium.Final exit 0
+leanchecker Jellium.Uniqueness exit 0
+
+4. Negative controls
+The same proof attached to a stronger statement that it does not prove (error K*r instead of K*r^2 in the charge count):
+rejected by nanoda exit 101: assertion failed: self.def_eq(u, v)
+rejected by con-ron exit 1: con-ron: rejected: type mismatch in theorem [at theorem Jellium.stronger_theorem, fold position 60733] (--verified) t=40.043s
+rejected by con-leche exit 1: con-leche: invalid: type mismatch in theorem Jellium.stronger_theorem [at theorem Jellium.stronger_theorem, fold position 60733] (--verified) t=72.6s
+rejected by leanchecker exit 1 (last line of its message: Jellium.StrongerStatement)
+rejected by lean4lean exit 1 (last line of its message: Jellium.StrongerStatement)
+With the axiom Classical.choice forbidden: Error: export file declares unpermitted axiom "Classical.choice"

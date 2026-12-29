@@ -1,0 +1,15 @@
+PASS  X closed
+PASS  a_t closed
+PASS  tau1 even
+PASS  g vanishes at x0,x1,x2,x3
+PASS  Ntp closed
+PASS  Nts closed
+PASS  Npp closed
+PASS  Nps closed
+PASS  Nss closed
+PASS  a_phi closed
+PASS  a_psi closed
+PASS  P11
+PASS  P31
+PASS  Dhat
+RESULT quick: PASS (14 checks)

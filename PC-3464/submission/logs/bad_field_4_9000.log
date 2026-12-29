@@ -1,0 +1,21 @@
+control: 1 added to coefficient no. 9000 of Ntp
+prime 2305842009213693919  w-node 5 (w=-8) done, points 4914000, nonzero residuals 50579542, 7 s
+  REJECTED A2^t       nonzero at 2681710 of 4914000 points
+  REJECTED A2^p       nonzero at 2890944 of 4914000 points
+  REJECTED A3_t^t     nonzero at 2682720 of 4914000 points
+  REJECTED A3_t^p     nonzero at 2887488 of 4914000 points
+  REJECTED A3_p^t     nonzero at 2845008 of 4914000 points
+  REJECTED A3_p^p     nonzero at 2682720 of 4914000 points
+  REJECTED A3_s^t     nonzero at 2682720 of 4914000 points
+  REJECTED A3_s^p     nonzero at 2682720 of 4914000 points
+  REJECTED A5         nonzero at 2682720 of 4914000 points
+  REJECTED Max^t      nonzero at 2678496 of 4914000 points
+  REJECTED Max^p      nonzero at 2886792 of 4914000 points
+  REJECTED Ein_t^p    nonzero at 3307512 of 4914000 points
+  REJECTED Ein_p^p    nonzero at 3099216 of 4914000 points
+  REJECTED Ein_s^p    nonzero at 3099216 of 4914000 points
+  REJECTED Ein_s^s    nonzero at 2682000 of 4914000 points
+  REJECTED Ein_uv     nonzero at 2712456 of 4914000 points
+  REJECTED Ein_uu-vv  nonzero at 2712528 of 4914000 points
+  REJECTED Ein_uu+vv  nonzero at 2682576 of 4914000 points
+RESULT prime 2305842009213693919 w-nodes [5,6) of 27, m-nodes 24, sigma 1: FAIL

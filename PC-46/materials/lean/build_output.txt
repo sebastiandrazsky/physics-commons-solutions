@@ -1,0 +1,25 @@
+lake build (in an empty build folder; compiled Mathlib v4.35.0 reused): exit 0, 9203 jobs, 155 modules of this project
+
+lake env lean Check.lean:
+exists_regularKerrSource : ∃ s, s.IsKerrSource
+'exists_regularKerrSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+KerrPerfectFluid.kerrSource_family : ∃ M0 > 0,
+  ∀ (M : ℝ),
+    0 < M →
+      M < M0 →
+        ∃ s,
+          s.IsKerrSource ∧
+            s.mass = M ∧
+              s.spin = M ∧
+                (0 < 3 * M / (4 * Real.pi) * (1 - 16 * M / 5) ∧
+                    ∀ (ρ : ℝ), s.eos ρ = ρ - 3 * M / (4 * Real.pi) * (1 - 16 * M / 5)) ∧
+                  (∀ x ∈ s.interior, 0 < s.pressure x) ∧
+                    (∃ x ∈ s.interior, x 0 * s.velocity x 1 + x 1 * s.velocity x 2 ≠ 0 ∨ s.velocity x 3 ≠ 0) ∧
+                      (∀ (x : KerrPerfectFluid.Space), x 0 ^ 2 + x 1 ^ 2 + x 2 ^ 2 ≤ 1 / 2 → x ∈ s.interior) ∧
+                        ∀ x ∈ s.body, x 0 ^ 2 + x 1 ^ 2 + x 2 ^ 2 ≤ 6 / 5
+'KerrPerfectFluid.kerrSource_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+All 9871 constants of the project were searched, 8099 of them theorems: no sorry, no axiom of its own, no opaque, unsafe or
+partial definition, no implemented_by or extern. 1 auxiliary constants with the ending _unsafe_rec are made by the compiler for recursive definitions; no other constant uses them. No theorem uses an axiom other than propext, Classical.choice, Quot.sound.
+The conclusion of exists_regularKerrSource is, as a term, the proposition
+  ∃ s : KerrPerfectFluid.Source, s.IsKerrSource

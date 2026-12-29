@@ -1,0 +1,4 @@
+A X^2 fit c0+c1 mu+c2 mu^2: [ 0.60377747  2.15507974 14.38377809]  formula (2.3): 0.60416
+TS2 X^2 fit c0+c1 mu+c2 mu^2: [ 1.34334577  2.82810764 16.0830566 ]  formula (2.3): 1.34145
+Curzon X^2 fit c0+c1 mu+c2 mu^2: [0.43981567 0.79866802 6.9557574 ]  formula (2.3): 0.43866
+jump of second derivatives at interface (max over pp,zz,pz) chi,al,b,ka,u: 1.4e+02 1.5e-05 3.8e-08 1.2e-08 8.3e-06  b_o-b_i (leading) 137.2

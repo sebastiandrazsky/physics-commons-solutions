@@ -1,0 +1,4 @@
+PASS  8 random parameter points, 2 space-time points each: P>0 and -g^TT >= (1-b^2)^2  [smallest ratio 1.819752]
+PASS  the same points: M > |Q|
+PASS  branch C, 12 random points: P_C>0 and -g^TT >= (1-b^2)^2  [smallest ratio 4.291992]
+RESULT sample: PASS (3 checks)

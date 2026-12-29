@@ -1,0 +1,22 @@
+j 1/2 parameters (log10, rho_b plain): {'rb': '0.005', 'R0': '2e17', 'r0': '1e-18', 'rA': '1e-4', 'hal': '1e4', 'hb': '2e21', 'hB': '3e20', 'hu': '3e21', 'hX': '3e5', 'hBs': '10', 'hHs': '1e10', 'w5': '1e26', 'e1': '1e-13', 'nu0': '1e-50'}
+slope 0.44007 | X_cal 41.366 | ||E||_1<= 7268.2 | ||beta||_0<= 1.8914e+4 | C_c 216.08 | eps_3 1.93e-7
+log10: C_tot 11.10 | C_M 11.10 | K 36.71 | c_s 5.05 | C_L 12.01 | C_S 14.35 | B 3.56 | c_0 -2.29 | b_* -45.86 ( -35.06 -45.86 -19.65 ) | K_p 35.93 | Q 22.15
+chi: c_chi 8.82 v 10.00 a 10.74 b 11.10 | alpha: S_L+S_P 12.59
+path, atoms/weights: {'chi': '11.10', 'laws': '4.72', 'alpha': '10.29', 'b': '10.60', 'kappa': '10.60', 'u': '10.87', 'tau': '9.65', 'X': '11.06', 'Bs': '-0.14', 'Hs': '8.92', 'B': '9.15'}
+tube, atoms/weights: {'chi': '10.84', 'laws': '4.72', 'alpha': '9.55', 'b': '10.60', 'kappa': '10.60', 'u': '10.83', 'B': '8.99'}
+K interior ['24.70', '27.29', '27.08', '36.71', '44.51'] surface ['13.00', '13.40', '47.90', '52.00', '35.08', '52.30']
+conditions: (C1)ok (C2)ok (C3)ok (C4)ok (C5)ok (C6)ok (C7)ok (C8)ok (C9)ok (C10)ok (C11)ok (C12)ok (C13)ok (C14)ok (C15)ok (C16)ok (C17)ok
+nu_0 = 10^-50.0   e_* = 10^-100.0  largest admissible e_*: 10^-91.45   ALL CONDITIONS HOLD: True
+
+j 1 parameters (log10, rho_b plain): {'rb': '0.005', 'R0': '2e17', 'r0': '1e-18', 'rA': '1e-4', 'hal': '1e4', 'hb': '2e21', 'hB': '3e20', 'hu': '3e21', 'hX': '3e5', 'hBs': '10', 'hHs': '1e10', 'w5': '1e26', 'e1': '1e-13', 'nu0': '1e-50'}
+slope 0.44007 | X_cal 41.366 | ||E||_1<= 3634.1 | ||beta||_0<= 1.8914e+4 | C_c 216.08 | eps_3 1.93e-7
+log10: C_tot 11.17 | C_M 11.17 | K 37.29 | c_s 5.05 | C_L 12.01 | C_S 14.42 | B 3.85 | c_0 -1.99 | b_* -45.68 ( -35.13 -45.68 -19.41 ) | K_p 36.51 | Q 22.58
+chi: c_chi 8.82 v 10.00 a 10.74 b 11.10 | alpha: S_L+S_P 12.59
+path, atoms/weights: {'chi': '11.10', 'laws': '4.65', 'alpha': '10.29', 'b': '10.90', 'kappa': '10.90', 'u': '11.17', 'tau': '9.95', 'X': '11.06', 'Bs': '-0.14', 'Hs': '8.92', 'B': '9.43'}
+tube, atoms/weights: {'chi': '10.84', 'laws': '4.65', 'alpha': '9.55', 'b': '10.90', 'kappa': '10.90', 'u': '11.13', 'B': '9.28'}
+K interior ['24.99', '27.29', '27.08', '37.29', '44.85'] surface ['13.30', '13.70', '47.90', '52.00', '35.08', '52.30']
+conditions: (C1)ok (C2)ok (C3)ok (C4)ok (C5)ok (C6)ok (C7)ok (C8)ok (C9)ok (C10)ok (C11)ok (C12)ok (C13)ok (C14)ok (C15)ok (C16)ok (C17)ok
+nu_0 = 10^-50.0   e_* = 10^-100.0  largest admissible e_*: 10^-91.69   ALL CONDITIONS HOLD: True
+
+all j in [1/2,1], 32 balls: conditions hold, largest admissible log10 e_*: (True, -91.76459590361769)
+maxima over the 32 balls (first four plain, others log10): {'b_0': '0.453325', 'X_cal': '42.3696', 'E': '7444.47', 'beta': '19373', 'c_chi': '8.848', 'v': '10.025', 'a': '10.767', 'b': '11.118', 'C_tot': '11.178', 'C_M': '11.178', 'K': '37.293', 'C_S': '14.428', 'frakB': '3.845', 'K_p': '36.515', 'Q': '22.582', 'eps_CM': '-1.768', '-b_*': '45.922', '-c_0': '2.287'}

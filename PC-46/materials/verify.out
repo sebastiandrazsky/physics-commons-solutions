@@ -1,0 +1,52 @@
+ok   (2.2)             inverse metric; control: sign of K^A_i in it                   deviation 0.0       control 98.0
+ok   Lemma 2.1         R_AB; control: sign of f_A f_B                                 deviation 0.0       control 17.0
+ok   Lemma 2.1         R(d_A, e_i); control: sign                                     deviation 0.0       control 6.9
+ok   Lemma 2.1         R(e_i, e_j); control: sign of f_A f^A                          deviation 0.0       control 8.8
+ok   Prop. 2.2         trace of E_AB = -(Y)/(Ym)                                      deviation 0.0       control 4.5e+3
+ok   Prop. 2.2         E_t^phi = -(omega)/(2Ym)                                       deviation 0.0       control 2.8e+2
+ok   Prop. 2.2         E_t^t - omega E_t^phi = -(U)/m; control: sign of W_t^2         deviation 0.0       control 2.2e+2
+ok   Prop. 2.2         E_ii = -(k) + 2(U)                                             deviation 0.0       control 2.2e+3
+ok   (2.7)             Theta = Y E(d_zeta, d_zeta)                                    deviation 0.0       control 5.1
+ok   (2.6)             mixed components vanish                                        deviation 0.0       control 1.1e+2
+ok   (2.9)             w^a (dw)_ab = -(mY)^-1 d_i psi Res                             deviation 0.0       control 2.1e+3
+ok   (2.11)            derivative of Theta, no equation used                          deviation 0.0       control 1.8e+4
+ok   (2.10)            conformal covariance of the five equations and Theta           deviation 0.0       control 6.8e+5
+ok   (3.1)             Kerr fields solve Section 2 with w = 0; control: 2 omega_K     deviation 1.0e-39   control 0.0068
+ok   (3.1)             Weyl form = Boyer-Lindquist form; control: sign of omega       deviation 6.9e-41   control 0.014
+ok   (13.2)            Kerr-Schild form = Boyer-Lindquist form; control: r - ia       deviation 2.3e-41   control 0.092
+ok   (3.3)             Theta on S = nu d_zeta Y / zeta; control: sign of the jump of Y'' deviation 2.0e-40   control 18.0
+ok   (4.4)             scaled equations = definition (4.3), mu = 0.1                  deviation 1.7e-46   control 1.2e+3
+ok   Lemma 4.1         products <w,w>, <w,w'>, <w,W>, ...; control: other sign of eps_s q chi I_1 deviation 6.8e-51   control 2.1
+ok   (13.1)            pressure formula = (2.5); control: sign of the omega term      deviation 1.1e-51   control 9.7e-8
+     (4.5) distance to the limit at mu = 1e-3, 1e-4: 5.18e-5 5.18e-7    (4.9): 0.000602 6.02e-5
+ok   (4.5)             interior limits, difference O(mu^2)                            deviation 1.6e-6    control 23.0
+ok   (4.9)             boundary limits, difference O(mu); control: sign of 6j         deviation 6.0e-5    control 9.6
+ok   Lemma 5.1         G(1) = G'(1) = 0, two moments; control: 1/7 - 1/lambda^2       deviation 1.5e-39   control 0.03
+ok   Theorem 5.2       interior equations of Xi_0; control: sign of 6 kappa           deviation 2.1e-38   control 6.6
+ok   Theorem 5.2       boundary conditions of Xi_0; control: 14 for 16 in X_0^2       deviation 3.6e-39   control 0.16
+ok   Section 5         X_0^2/(2 j^2) = 18/7 - 50/lambda^2 = 1.0661962, |X_0|/j = 1.4603; control: 49 deviation 4.6e-41   control 0.03
+ok   (5.1)             Lap_3 Re(zeta bar h) = 6 Re h' - r d_r (Im h/varpi)            deviation 4.6e-41   control 1.9
+ok   (6.3)             matrix entries for n = 1..4; control: sign                     deviation 7.0e-26   control 8.0
+ok   (6.3)             min over n <= 12 of det/(I J <g>_1) = 1.0935 >= 1; control: n-1 for n+1 deviation 0.0       control 1.9
+ok   (7.2)             gradient product and flat derivative                           deviation 9.2e-41   control 2.7
+ok   (7.3)             Lap_n in characteristic form                                   deviation 1.9e-40   control 0.73
+ok   (7.4)             y in terms of rho and T                                        deviation 4.5e-42   control 0.26
+ok   (8.2)             integrals along the two characteristics                        deviation 7.2e-43   control 0.012
+ok   (8.3)             moments                                                        deviation 7.2e-43   control 0.015
+ok   (8.4)             Abel operator and its inverse on powers                        deviation 2.3e-41   control 0.32
+     (8.6) ratio integral / main term for m = 40, 80, 160: ['1.01218', '1.00612', '1.00307']   rho_* = 0.432375  M_* = 0.4760096
+ok   (8.6)             extrapolated ratio is 1; control: a_m/2                        deviation 1.6e-5    control 1.0
+ok   (9.2)             gauge variation of F_1..F_5 at a generic state                 deviation 1.1e-39   control 0.00054
+ok   (9.1)             gauge variation of F_7..F_11 on S; control: f_2 omitted        deviation 8.6e-38   control 0.00059
+ok   (9.1)             gauge variation of F_12 and F_13; control: p_chi omitted       deviation 7.4e-38   control 0.015
+ok   (9.0)             mu dX on S for a state with F_13 != 0; control: third term omitted deviation 8.0e-62   control 7.2e-5
+ok   (10.2)            rows 1-5, difference O(mu); control: E for 2E in P_1           deviation 2.0e-13   control 1.4
+ok   (10.2)            rows 7-13 with the gauge part 3H, -2H; control: -3H            deviation 7.1e-8    control 4.8
+     lambda = 5.76345919689   G(0) = 12.60485   144 lambda^2/175 - 16 = 11.33323   4 (A G(0))^2/j^2 = 119.577
+ok   Section 5         j_1(lambda) < 0 and j_l > 0 on (0, lambda], l = 3..11; control: l = 1 deviation 0.0       control 1.0
+ok   Section 5         tan x < x at x = 4.41 and 4.41^2 > 175/9; control: x = 4.50    deviation 0.0       control 1.0
+ok   (7.14)            level of s, 4000 points, c = 0.1; control: offset omitted      deviation 0.0       control 5.4e-6
+ok   (7.13)            level along zeta bar = const, 800 paths, c = 1/32; control: offset kept deviation 0.0       control 0.031
+ok   Remark 5.3        Psi_2 and J of a circular flow, 40 rotation laws; control: 3/2 for 5/2 deviation 0.0       control 0.31
+ok   (5.2)             -MQ/J^2 >= 25/8 R/M, equality if rigid; control: 26/8          deviation 0.0       control 0.13
+time 9 s; all tests passed

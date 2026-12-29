@@ -1,0 +1,75 @@
+Other kernels on the compiled project in this folder (28 December 2026, Linux container, aarch64)
+export of exists_regularKerrSource KerrPerfectFluid.kerrSource_family from KerrSource: exit 0, 18778238 lines, 1001335531 bytes, sha256 54dbf2c3a5bd3d497d43c219692fba07cbbb0af8b6fbae4f314c26c92f3c9f9a
+
+theorem exists_regularKerrSource :
+  Exists (fun (s : KerrPerfectFluid.Source) => KerrPerfectFluid.Source.IsKerrSource s) :=
+  _
+
+theorem KerrPerfectFluid.kerrSource_family :
+  Exists
+    (fun (M0 : Real) =>
+    And (GT.gt M0 (OfNat.ofNat 0))
+      (forall (M : Real),
+      LT.lt (OfNat.ofNat 0) M → LT.lt M M0 → Exists
+        (fun (s : KerrPerfectFluid.Source) =>
+        And (KerrPerfectFluid.Source.IsKerrSource s)
+          (And (Eq (KerrPerfectFluid.Source.mass s) M)
+            (And (Eq (KerrPerfectFluid.Source.spin s) M)
+              (And
+                (And
+                  (LT.lt (OfNat.ofNat 0)
+                    (HMul.hMul (HDiv.hDiv (HMul.hMul (OfNat.ofNat 3) M) (HMul.hMul (OfNat.ofNat 4) Real.pi))
+                      (HSub.hSub (OfNat.ofNat 1) (HDiv.hDiv (HMul.hMul (OfNat.ofNat 16) M) (OfNat.ofNat 5)))))
+                  (forall (ρ : Real),
+                  Eq (KerrPerfectFluid.Source.eos s ρ)
+                    (HSub.hSub ρ
+                      (HMul.hMul (HDiv.hDiv (HMul.hMul (OfNat.ofNat 3) M) (HMul.hMul (OfNat.ofNat 4) Real.pi))
+                        (HSub.hSub (OfNat.ofNat 1) (HDiv.hDiv (HMul.hMul (OfNat.ofNat 16) M) (OfNat.ofNat 5)))))))
+                (And
+                  (forall (x : KerrPerfectFluid.Space),
+                  Membership.mem (KerrPerfectFluid.Source.interior s) x → LT.lt (OfNat.ofNat 0)
+                    (KerrPerfectFluid.Source.pressure s x))
+                  (And
+                    (Exists
+                      (fun (x : KerrPerfectFluid.Space) =>
+                      And (Membership.mem (KerrPerfectFluid.Source.interior s) x)
+                        (Or
+                          (Ne
+                            (HAdd.hAdd
+                              (HMul.hMul (x (OfNat.ofNat 0)) (KerrPerfectFluid.Source.velocity s x (OfNat.ofNat 1)))
+                              (HMul.hMul (x (OfNat.ofNat 1)) (KerrPerfectFluid.Source.velocity s x (OfNat.ofNat 2))))
+                            (OfNat.ofNat 0))
+                          (Ne (KerrPerfectFluid.Source.velocity s x (OfNat.ofNat 3)) (OfNat.ofNat 0)))))
+                    (And
+                      (forall (x : KerrPerfectFluid.Space),
+                      LE.le
+                          (HAdd.hAdd
+                            (HAdd.hAdd (HPow.hPow (x (OfNat.ofNat 0)) (OfNat.ofNat 2))
+                              (HPow.hPow (x (OfNat.ofNat 1)) (OfNat.ofNat 2)))
+                            (HPow.hPow (x (OfNat.ofNat 2)) (OfNat.ofNat 2)))
+                          (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 2)) →
+                      Membership.mem (KerrPerfectFluid.Source.interior s) x)
+                      (forall (x : KerrPerfectFluid.Space),
+                      Membership.mem (KerrPerfectFluid.Source.body s) x → LE.le
+                        (HAdd.hAdd
+                          (HAdd.hAdd (HPow.hPow (x (OfNat.ofNat 0)) (OfNat.ofNat 2))
+                            (HPow.hPow (x (OfNat.ofNat 1)) (OfNat.ofNat 2)))
+                          (HPow.hPow (x (OfNat.ofNat 2)) (OfNat.ofNat 2)))
+                        (HDiv.hDiv (OfNat.ofNat 6) (OfNat.ofNat 5)))))))))))) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 74306 declarations with no errors
+
+nanoda good.txt exit 0
+con-ron: accepted 71849 declarations (--verified)
+con-ron good.txt exit 0
+
+leanchecker, one run per file: 155 runs pass. Runs that did not finish:
+leanchecker KerrSource exit 137 
+(KerrSource is the top file, which only imports the other modules; exit 137 means that the process was killed.)

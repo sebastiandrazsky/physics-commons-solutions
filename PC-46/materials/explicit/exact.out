@@ -1,0 +1,2 @@
+(a) five interior rows and the pressure: [True, True, True, True, True, True]  control: [False, False, False, False, False, False]
+(b) orders, interior+pressure and surface: [True, True, True, True, True, True] [True, True, True, True, True, True]  control: [False, False, False, False, False, False] [False, False, False, False, False, False]

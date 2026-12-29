@@ -1,0 +1,5 @@
+1: max error 9.0e-09
+2: max error 1.1e-08
+3: max error of d(K)=f 2.6e-07
+   second z-derivative at varpi=0.6 just below and above z=r_1: gauge int f dvarpi dz: 1.153 -0.844 ; radial gauge: -0.397 -0.415
+4: max error 5.3e-15

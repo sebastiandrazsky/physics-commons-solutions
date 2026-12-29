@@ -1,0 +1,6 @@
+Kerr j=0.6                     M=0.02: series - closed form: U 6.0e-35, omega 3.8e-37; Einstein tensor of closed form 8.7e-32 (size of e^2k - 1: 4.0e-04)
+Tomimatsu-Sato 2 j=0.6         M=0.02: series - closed form: U 2.6e-34, omega 2.8e-37; Einstein tensor of closed form 2.9e-31 (size of e^2k - 1: 4.0e-04)
+Tomimatsu-Sato 2 j=0.6         M=0.1: series - closed form: U 1.9e-34, omega 4.9e-36; Einstein tensor of closed form 4.5e-32 (size of e^2k - 1: 1.0e-02)
+same, quadrupole 1.001 times   M=0.02: series - closed form: U 4.0e-34, omega 6.1e-34; Einstein tensor of closed form 1.1e-31 (size of e^2k - 1: 4.0e-04)
+family j=0.3 q=0               M=0.1: series - closed form: U 1.1e-34, omega 1.5e-34; Einstein tensor of closed form 1.0e-32 (size of e^2k - 1: 9.9e-03)
+family j=0.3 q=0.15            M=0.05: series - closed form: U 1.8e-34, omega 3.4e-35; Einstein tensor of closed form 1.8e-32 (size of e^2k - 1: 2.5e-03)

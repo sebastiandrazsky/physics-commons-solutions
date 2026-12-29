@@ -1,0 +1,5 @@
+prime 2305842009213693919  w-node 5 (w=-8) done, points 4914000, nonzero residuals 13056119, 7 s
+  REJECTED Max^t      nonzero at 4068602 of 4914000 points
+  REJECTED Max^p      nonzero at 4493977 of 4914000 points
+  REJECTED Max^s      nonzero at 4493540 of 4914000 points
+RESULT prime 2305842009213693919 w-nodes [5,6) of 27, m-nodes 24, sigma -1: FAIL

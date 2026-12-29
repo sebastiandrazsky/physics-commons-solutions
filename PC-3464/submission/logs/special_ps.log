@@ -1,0 +1,14 @@
+PASS  w=(r+1)^2/r and q^2 k = beta(1-alpha^2)/(alpha(1-beta^2))
+PASS  Moebius map: x=1,-1,-1/alpha,-1/beta -> x3,x1,x2=1,oo
+PASS  gauge field zero
+PASS  (C) conformal factor
+PASS  tau1,tau2,p_phi,p_psi
+PASS  (A) inverse angular block (three components, one orientation sign)
+PASS  (B) determinant
+PASS  (D) rotation one-form
+PASS  g_TT
+PASS  g(u)(1+beta x)^4 = const G(x)
+PASS  L'^2 = 16 alpha^2 k_PS^2/(1-alpha^2)^2
+PASS  scale of the angles (period 2 pi)
+PASS  scale of the time coordinate
+RESULT special_ps: PASS (13 checks)

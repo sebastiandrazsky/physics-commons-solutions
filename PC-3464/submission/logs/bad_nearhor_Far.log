@@ -1,0 +1,16 @@
+PASS  Lam
+PASS  nu2
+PASS  K^a
+PASS  n^a
+PASS  M^{ab} of (5.10) = gamma Mfile^{ab}/(1-U^2)
+PASS  gauge field a_a, E0 (constant)
+PASS  period vectors
+PASS  Lam det(gam)/(1-U^2) independent of U
+PASS  gam(m1,.) = 0 at the poles
+PASS  no conical singularity: gam(m1,m1)/((1-U^2) Lam) = 1 at the poles
+PASS  A2 (file) = (A_H/8 pi^2)^2
+PASS  printed closed forms of nu2, Lam det(gam)/(1-U^2), ratio of n
+PASS  (4.6) area: (A_H/8 pi^2)^2 = lam^4 (p_psi^2-p_phi^2)^2 h T(n)^2 * (1/4)(int du/(u-h)^2)^2
+FAIL  (5.12) area law, sign +
+RESULT nearhor C: FAIL
+time="2026-12-28T13:20:00+01:00" level=fatal msg="exec failed with exit code 1"

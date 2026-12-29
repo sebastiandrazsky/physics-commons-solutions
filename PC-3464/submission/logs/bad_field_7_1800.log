@@ -1,0 +1,22 @@
+control: 1 added to coefficient no. 1800 of ap
+prime 2305842009213693919  w-node 5 (w=-8) done, points 4914000, nonzero residuals 59802222, 7 s
+  REJECTED A2^t       nonzero at 2799360 of 4914000 points
+  REJECTED A2^p       nonzero at 3012552 of 4914000 points
+  REJECTED A2^s       nonzero at 2799324 of 4914000 points
+  REJECTED A3_p^t     nonzero at 2968200 of 4914000 points
+  REJECTED A3_p^p     nonzero at 2799360 of 4914000 points
+  REJECTED A3_p^s     nonzero at 2799360 of 4914000 points
+  REJECTED A4         nonzero at 2799360 of 4914000 points
+  REJECTED Max^t      nonzero at 3229920 of 4914000 points
+  REJECTED Max^p      nonzero at 3446664 of 4914000 points
+  REJECTED Max^s      nonzero at 3446664 of 4914000 points
+  REJECTED Ein_t^p    nonzero at 3451896 of 4914000 points
+  REJECTED Ein_t^s    nonzero at 3451896 of 4914000 points
+  REJECTED Ein_p^p    nonzero at 3265920 of 4914000 points
+  REJECTED Ein_p^s    nonzero at 3265920 of 4914000 points
+  REJECTED Ein_s^p    nonzero at 3233948 of 4914000 points
+  REJECTED Ein_s^s    nonzero at 3234816 of 4914000 points
+  REJECTED Ein_uv     nonzero at 3265222 of 4914000 points
+  REJECTED Ein_uu-vv  nonzero at 3265920 of 4914000 points
+  REJECTED Ein_uu+vv  nonzero at 3265920 of 4914000 points
+RESULT prime 2305842009213693919 w-nodes [5,6) of 27, m-nodes 24, sigma 1: FAIL

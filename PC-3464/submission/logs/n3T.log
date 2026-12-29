@@ -1,0 +1,20 @@
+PASS  x2 is a root of q2
+PASS  theta+1/theta = J, J = z(1-m^2(w-3))/(1-m^2)
+PASS  Delta(q=b=0) does not contain m
+PASS  Delta = (1+al) S4, S4 of degree 4 in q
+PASS  s_l = (1-al^2) A_l + q(1+al) B_l for even l;  (1+al^2) A_l + q(1-al) B_l + q^2 C_l for odd l; B_3 = 0
+PASS  s_(6-l)(q) = s_l(-q)
+PASS  S4 > 0, s0, y=+1: a>0 and a^2-a'^2 m^2>0 on 0<rho<theta<1
+PASS  S4 > 0, s0, y=-1: a>0 and a^2-a'^2 m^2>0 on 0<rho<theta<1
+PASS  S4 > 0, s2, y=+1: a>0 and a^2-a'^2 m^2>0 on 0<rho<theta<1
+PASS     the same on theta=1 (extremal, both signs of m)
+PASS  S4 > 0, s2, y=-1: a>0 and a^2-a'^2 m^2>0 on 0<rho<theta<1
+PASS     the same on theta=1 (extremal, both signs of m)
+PASS  S4 > 0, s1, y=0: a>0 and a^2-a'^2 m^2>0 on 0<rho<theta<1
+PASS  S4 > 0, s1, 4 a0 a2-a1^2: a>0 and a^2-a'^2 m^2>0 on 0<rho<theta<1
+PASS  S4 > 0, s3, y=0: a>0 and a^2-a'^2 m^2>0 on 0<rho<theta<1
+PASS     the same on theta=1 (extremal, both signs of m)
+PASS  S4 > 0, s3, y^2=1: a>0 and a^2-a'^2 m^2>0 on 0<rho<theta<1
+PASS     the same on theta=1 (extremal, both signs of m)
+PASS  m=0: Delta = -(r+1)(1+al)( (1-al^2 c^2) - [c vs (1+al)+al(1-c^2)]/r )
+RESULT n3T: PASS (19 checks)

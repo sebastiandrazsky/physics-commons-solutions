@@ -1,0 +1,47 @@
+TEST of the profile constants (grids): {'F2': '17.4458', 'F3': '95.9519', 'sG': '5.340408', 'K4': '194614.6', 'j0': '0.1730484', 'i0': '0.4', 'cD': '0.4308545', 'c3': '1.03014', 'c3G': '8.975045', 'Sb': '0.2603579', 'SE': '2.378241', 'kV': '1.822416', 'ke': '3.000963'}
+used: {'j0': '0.102266', 'i0': '0.201826', 'cD': '0.430854', 'F2': '17.45', 'F3': '95.96', 'K4': '1.95e5', 'sG': '5.341', 'c3': '1.0453', 'c3G': '9.168', 'kV': '11.64', 'ke': '3.05', 'Sb': '0.558', 'SE': '6.04'}
+start state against the norm tables of start9.json (tau,X,chi,alpha,E,beta, orders 0..9): largest relative difference 2.0e-12
+residual, orders 1,2: state 9e-55; one coefficient of chi^(1) changed by 1e-9: 1e+06; H^(2)_0 changed by 1e-9: 2e-09
+nu=1e-8 R0=3e10, largest quotient left side / right side:
+  (D1) ok      0.433
+  (D2) ok      1
+  (D3) ok      0.0224
+  (C2) ok      0.796
+  (C6) ok      0.0234
+  (C7) ok      1.68e-05
+  (C8) ok      0.00173
+  (D4) ok      1
+  (D12) ok      1
+  (D5) ok      1
+  (D6) ok      0.756
+  (D7) ok      0.969
+  (D8) ok      1.41e-06
+  (D9) ok      2.95e-07
+  (C1) ok      0.944
+  (C12) ok      5.05e-08
+  (D10) ok      8.05e-08
+  (D11) ok      0.000385
+  (C13) ok      9.97e-09
+  (C14) ok      0.0232
+  (D13) ok      7.1e-05
+ALL CONDITIONS HOLD: True
+log10 of the components of y, here / range_check.py: E 2.20/2.20 B 3.05/3.05 v 3.41/3.41 a 4.14/4.14 b 4.48/4.48 a1 3.42/3.42 b1 3.89/3.89 cchi 7.47/7.47 cal 9.35/9.35 Qa 6.44/6.44 XX 1.54/1.54 cb 6.04/6.04 Vb 4.54/4.54 Hs 15.78/15.78 fk 15.47/15.47 kc 15.51/15.51 dBp 14.44/14.44 dBc 14.80/14.80 fv 15.49/15.49 cv 16.52/16.52 G 17.30/17.30 d 17.32/17.32 X 7.60/7.60 ya 13.27/13.27 gS1 0.08/0.08
+largest difference of log10: 0.001
+tube: v 4.68/4.68 a 5.41/5.41 b 5.75/5.75
+log10, here / range_check.py: CM 1.27/1.27 CS 4.54/4.55 BB 3.58/3.58 b0 -40.75/-40.20 bst -34.90/-34.91 Kp 6.30/6.30 | Q 1.96e+03 C_f 12.8 b0/b* 1.41e-06 | residual of the orders 1..9: 10^-80.39
+tail/w, log10, path/core/S: [['-45.72', '-45.33', '-40.75', '-45.28', '-46.53'], ['-52.24', '-51.87', '-55.02', '-54.49', '-55.79'], ['-55.47', '-54.64', '-54.42', '-53.74', '-56.69', '-48.18']]
+CONTROL nu=1e-6 fails: D4 
+CONTROL nu=1e-7 fails: D6,D8 
+CONTROL R0=1e9 fails: C2,D4 
+CONTROL c0=1e-5 fails: D7,C1 
+CONTROL h_chi core 1e6 fails: D6 
+CONTROL c_kappa=1e-5 fails: C2,C7,D4 
+CONTROL j0/50 fails: D4 
+CONTROL 3000 F3 fails: C6,D4 
+CONTROL residual 1e-15 mu^2 in row 1 fails: D8 
+CONTROL h_B without the enlargement of Section 10 fails: C14 
+CONTROL all bounds x1.1, accepted parameters fails: D6 
+CONTROL start state coefficients x1e9 fails: C13 
+MARGIN  nu=3.1623e-8 holds 
+MARGIN  100 C_S holds 
+MARGIN  all bounds x1.1 with h_chi=1e6, c0=1e-8 holds 

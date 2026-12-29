@@ -1,0 +1,32 @@
+PASS  x2 is a root of q2
+PASS  delta^2 = E(E+4m), pd = p_psi^2-p_phi^2
+PASS  (4.6) area from N^{mn}(u,x2)
+FAIL  (4.5) surface gravity from N^{mn}
+FAIL  (4.7) product
+PASS  alpha_t of Section 2.2
+PASS  x2 is a root of q2
+PASS  delta^2 = E(E+4m), pd = p_psi^2-p_phi^2
+PASS  (4.6) area from N^{mn}(u,x2)
+FAIL  (4.5) surface gravity from N^{mn}
+FAIL  (4.7) product
+PASS  alpha_t of Section 2.2
+PASS  x2 is a root of q2
+PASS  delta^2 = E(E+4m), pd = p_psi^2-p_phi^2
+PASS  (4.6) area from N^{mn}(u,x2)
+FAIL  (4.5) surface gravity from N^{mn}
+FAIL  (4.7) product
+PASS  alpha_t of Section 2.2
+PASS  x2 is a root of q2
+PASS  delta^2 = E(E+4m), pd = p_psi^2-p_phi^2
+PASS  (4.6) area from N^{mn}(u,x2)
+FAIL  (4.5) surface gravity from N^{mn}
+FAIL  (4.7) product
+PASS  alpha_t of Section 2.2
+PASS  x2 is a root of q2
+PASS  delta^2 = E(E+4m), pd = p_psi^2-p_phi^2
+PASS  (4.6) area from N^{mn}(u,x2)
+FAIL  (4.5) surface gravity from N^{mn}
+FAIL  (4.7) product
+PASS  alpha_t of Section 2.2
+RESULT horizon: FAIL
+time="2026-12-28T13:19:57+01:00" level=fatal msg="exec failed with exit code 1"

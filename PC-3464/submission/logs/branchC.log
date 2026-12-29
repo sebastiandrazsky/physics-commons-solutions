@@ -1,0 +1,25 @@
+PASS  degrees
+PASS  (5.6) rank one on U=1
+PASS  (5.6) A(vector) constant on U=1
+PASS  (5.6) rank one on U=-1
+PASS  (5.6) A(vector) constant on U=-1
+PASS  (5.6) rank one on V=1
+PASS  (5.6) A(vector) constant on V=1
+PASS  dipole
+PASS  (5.5) K == (2/s)^2
+PASS  (5.5) PC == (s^2/4)*(1-b^2)*(1-c^2)*(1+V)^2*( (1+U)^2*Q0 + (1-U^2)*Q1 + (1-U)^2*Q2 )
+PASS  (5.7) N0 = C0 n n, n independent of U
+PASS  (5.7) N1 = C0 (n p+p n), p independent of U
+PASS  (5.7) C0 = 16(1-m)G0 (U^2-1) hC, hC independent of U
+PASS  (5.7) hC as printed
+PASS  (5.7) A(n+d p) = const + const d + O(d^2)
+PASS  T as in metric_C.txt
+PASS  (5.9) T(n) as printed
+PASS  P_C(1,1) printed
+PASS  (U-V)^2 N^TT starts with (U-1)(V-1)
+PASS  -g^TT = (1-b^2)^2 at infinity
+PASS  ln(-g^TT) depends on a+a' at first order
+PASS  (5.8) M
+PASS  (5.8) Q
+PASS  charges_C.txt: M, Q, D, J_S1, J_S2
+RESULT branchC: PASS (24 checks)

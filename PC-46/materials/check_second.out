@@ -1,0 +1,13 @@
+(a) lambda 5.76345919689  rho_* 0.4323750348  E_*/A 0.4760096024  k_0 8.5061724  G(0) 12.604847  G(0) rho_2^2/E_* 0.955937  0.02 k_0 0.170123
+    varkappa_1 0.02437046598  G(rho_*) 2.546211608
+(b) largest residual of the identities 2.05e-40
+(c) h_*(1/w)-h_*(w), h_*' - (1-w^-2)B_*: 2.5e-91 9.8e-91
+    e = 1.0e-12  largest deviations of u, zD u, alpha, zD alpha, kappa: ['2.8e-10', '8.4e-10', '1.6e-12', '3.2e-12', '3.0e-14']
+    e = 1.0e-14  largest deviations of u, zD u, alpha, zD alpha, kappa: ['2.8e-12', '8.4e-12', '1.6e-14', '3.2e-14', '3.0e-18']
+(d) points 250  min (1-|s|/K)/(delta+|xi|^2) = 0.9965  violations along H-paths 0  least growth rate of delta 2.0
+(e) ell <- N_2, n^(1/2)  predicted 0.7576794  n=40,80,160: ['0.7479488', '0.752758', '0.7552043']  extrapolated 0.7576794
+(e) ell <- N_1, n^(-1/2) predicted 3.718103  n=40,80,160: ['3.426163', '3.566402', '3.640734']  extrapolated 3.718071
+(e) beta <- N_1, n^(1/2) predicted 77.71366  n=40,80,160: ['73.71927', '75.63802', '76.65506']  extrapolated 77.71322
+(e) beta <- N_2, n^(3/2) predicted 11.11894  n=40,80,160: ['11.33076', '11.22428', '11.17146']  extrapolated 11.11893
+(f) largest deviation of (8.1) 5.92e-31
+(g) largest deviation of the Kerr-Schild form 1.08e-18

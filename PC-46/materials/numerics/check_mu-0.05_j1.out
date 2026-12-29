@@ -1,0 +1,48 @@
+== stars/star_mu-0.05_j1_14_4_5.txt  mu=-0.05 j=1.0 resolution=(14, 4, 5)
+Einstein residual max|G_ab-8 pi T_ab|/(8 pi eps_s), gauge in: max 6.28e-13  mean 1.25e-14   (largest |G_ab| 0.995)
+eigenvalues of G^a_b (double precision): |eps_G - eps|/eps_s max 6.3e-13, |p_G - p|/eps_s max 6.3e-13
+velocity norm |u.u+1| max 7.7e-34;  signature det<0 all: True
+Einstein residual max|G_ab-8 pi T_ab|/(8 pi eps_s), gauge glob: max 6.28e-13  mean 2.65e-14   (largest |G_ab| 0.995)
+exterior Kerr pull-back: max|R_ab|/(8 pi eps_s) 1.1e-24
+junction: max jump of g_ab 4.35e-18,  of d_c g_ab 7.54e-17   (size of d_c g_ab there 5.04e-03; M/R = 0.0025)
+elementary flatness on the axis: max |circumference/(2 pi radius) - 1| 2.36e-18
+pressure: min p/(eps_s e (1-r^2)) = 0.359617 at r=0.001 theta=1.57;  centre p/(eps_s e) = 0.359616660036;  max 0.375500
+energy density: min eps/eps_s = 1.000002499, max 1.000938750;  n^2/eps_s min 1.000005
+surface: max |p|/(eps_s e) 1.1e-20
+Komar volume integrals over the fluid: M/e - 1 = -5.76e-22,  J/(j e^2) - 1 = 2.35e-19
+Komar surface integrals, interior metric, r=1: M/e - 1 = 1.52e-27,  J/(j e^2) - 1 = -3.16e-20
+Komar surface integrals, Kerr side, r=1: M/e - 1 = 7.41e-31,  J/(j e^2) - 1 = -1.75e-30
+Komar surface integrals, Kerr side, r=3: M/e - 1 = 3.96e-30,  J/(j e^2) - 1 = -3.66e-32
+RESULT (14, 4, 5) ein_in=6.28e-13 unorm=1.16e-33 ein_glob=6.28e-13 vac=1.14e-24 j0=4.35e-18 j1=7.54e-17 flat=2.36e-18 pmin=3.60e-01 pS=1.12e-20 M=-5.76e-22 J=2.35e-19
+== stars/star_mu-0.05_j1_18_6_7.txt  mu=-0.05 j=1.0 resolution=(18, 6, 7)
+Einstein residual max|G_ab-8 pi T_ab|/(8 pi eps_s), gauge in: max 2.91e-17  mean 4.90e-19   (largest |G_ab| 0.995)
+eigenvalues of G^a_b (double precision): |eps_G - eps|/eps_s max 9.3e-16, |p_G - p|/eps_s max 2.9e-17
+velocity norm |u.u+1| max 1.2e-33;  signature det<0 all: True
+Einstein residual max|G_ab-8 pi T_ab|/(8 pi eps_s), gauge glob: max 2.91e-17  mean 1.11e-18   (largest |G_ab| 0.995)
+exterior Kerr pull-back: max|R_ab|/(8 pi eps_s) 3.4e-25
+junction: max jump of g_ab 2.46e-23,  of d_c g_ab 1.94e-21   (size of d_c g_ab there 5.04e-03; M/R = 0.0025)
+elementary flatness on the axis: max |circumference/(2 pi radius) - 1| 1.78e-23
+pressure: min p/(eps_s e (1-r^2)) = 0.359617 at r=0.001 theta=1.57;  centre p/(eps_s e) = 0.359616660040;  max 0.375500
+energy density: min eps/eps_s = 1.000002499, max 1.000938750;  n^2/eps_s min 1.000005
+surface: max |p|/(eps_s e) 9.6e-26
+Komar volume integrals over the fluid: M/e - 1 = 3.50e-27,  J/(j e^2) - 1 = -2.63e-25
+Komar surface integrals, interior metric, r=1: M/e - 1 = -3.44e-31,  J/(j e^2) - 1 = 4.10e-29
+Komar surface integrals, Kerr side, r=1: M/e - 1 = -4.36e-30,  J/(j e^2) - 1 = -1.82e-30
+Komar surface integrals, Kerr side, r=3: M/e - 1 = -4.76e-29,  J/(j e^2) - 1 = -2.33e-32
+RESULT (18, 6, 7) ein_in=2.91e-17 unorm=7.70e-34 ein_glob=2.91e-17 vac=3.44e-25 j0=2.46e-23 j1=1.94e-21 flat=1.78e-23 pmin=3.60e-01 pS=9.62e-26 M=3.50e-27 J=-2.63e-25
+== stars/star_mu-0.05_j1_22_7_9.txt  mu=-0.05 j=1.0 resolution=(22, 7, 9)
+Einstein residual max|G_ab-8 pi T_ab|/(8 pi eps_s), gauge in: max 4.62e-21  mean 7.22e-23   (largest |G_ab| 0.995)
+eigenvalues of G^a_b (double precision): |eps_G - eps|/eps_s max 3.5e-16, |p_G - p|/eps_s max 1.4e-18
+velocity norm |u.u+1| max 1.2e-33;  signature det<0 all: True
+Einstein residual max|G_ab-8 pi T_ab|/(8 pi eps_s), gauge glob: max 4.97e-20  mean 3.86e-21   (largest |G_ab| 0.995)
+exterior Kerr pull-back: max|R_ab|/(8 pi eps_s) 8.8e-25
+junction: max jump of g_ab 2.50e-28,  of d_c g_ab 2.86e-25   (size of d_c g_ab there 5.04e-03; M/R = 0.0025)
+elementary flatness on the axis: max |circumference/(2 pi radius) - 1| 1.33e-28
+pressure: min p/(eps_s e (1-r^2)) = 0.359617 at r=0.001 theta=1.57;  centre p/(eps_s e) = 0.359616660040;  max 0.375500
+energy density: min eps/eps_s = 1.000002499, max 1.000938750;  n^2/eps_s min 1.000005
+surface: max |p|/(eps_s e) 6.7e-31
+Komar volume integrals over the fluid: M/e - 1 = -6.31e-32,  J/(j e^2) - 1 = -2.57e-29
+Komar surface integrals, interior metric, r=1: M/e - 1 = 4.73e-30,  J/(j e^2) - 1 = -3.42e-29
+Komar surface integrals, Kerr side, r=1: M/e - 1 = -4.44e-30,  J/(j e^2) - 1 = -1.79e-30
+Komar surface integrals, Kerr side, r=3: M/e - 1 = 4.22e-30,  J/(j e^2) - 1 = -1.41e-31
+RESULT (22, 7, 9) ein_in=4.62e-21 unorm=9.63e-34 ein_glob=4.97e-20 vac=8.75e-25 j0=2.50e-28 j1=2.86e-25 flat=1.33e-28 pmin=3.60e-01 pS=6.67e-31 M=-6.31e-32 J=-2.57e-29

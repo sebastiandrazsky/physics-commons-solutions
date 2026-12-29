@@ -1,0 +1,6 @@
+PASS  x2 is a root of q2
+PASS  theta+1/theta = J, J = z(1-m^2(w-3))/(1-m^2)
+PASS  Delta(q=b=0) does not contain m
+FAIL  Delta = (1+al) S4, S4 of degree 4 in q
+RESULT n3T: FAIL
+time="2026-12-28T13:19:49+01:00" level=fatal msg="exec failed with exit code 1"

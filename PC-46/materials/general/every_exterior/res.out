@@ -1,0 +1,12 @@
+A e=0.0003 LM,KI,KO=2,8,14 | max row on grid 7e-02 | off grid: in 5e-05 1e-04 2e-04 5e-04 7e-04 out 3e-03 6e-02 2e-04 2e-05 4e-02 surf 5e-03 1e-03 2e-02 7e-02 2e-03 2e-03 7e-03 4e-02 | interface chi 6e-03 jump 6e-03 2e-02 1e-05 1e-04 1e-03 grad 2e-03 5e-02 7e-05 2e-04 4e-03
+    r_I 0.46739..0.46749 Theta/e2 1e-03 X2 0.37157 0.38945 0.40759 target 0.60416 J/e2 0.3091853 p/pst 0.8455..1.0006 | G-8piT in: 5e-09 of 2e-03, tA 8e-21 of 1e-05 (sign flipped 2e-05); out 5e-09 of 2e-03, tA 4e-22 of 1e-06 (2e-06)
+    L_i 11.4893 (11.5017) B_i -109.303 (-128.069) steps 2e+03 1e+01 7e-02 7e-02 7e-02 t 14
+A e=0.0003 LM,KI,KO=4,10,18 | max row on grid 3e-03 | off grid: in 7e-05 3e-05 1e-06 3e-06 6e-05 out 3e-05 3e-03 8e-06 7e-07 2e-03 surf 5e-04 4e-06 2e-04 4e-04 1e-05 6e-06 1e-05 2e-04 | interface chi 3e-04 jump 4e-04 4e-04 1e-06 6e-07 2e-05 grad 1e-03 3e-03 8e-06 4e-06 1e-04
+    r_I 0.47043..0.47111 Theta/e2 9e-06 X2 0.64242 0.64436 0.64625 target 0.60416 J/e2 0.3000361 p/pst 0.7914..1.0003 | G-8piT in: 3e-10 of 2e-03, tA 1e-20 of 1e-05 (sign flipped 3e-05); out 7e-11 of 2e-03, tA 4e-22 of 1e-06 (2e-06)
+    L_i 11.4637 (11.5017) B_i -129.484 (-128.069) steps 2e+03 2e-01 3e-03 3e-03 3e-03 t 25
+A e=0.0003 LM,KI,KO=4,12,24 | max row on grid 2e-05 | off grid: in 4e-09 3e-09 8e-09 2e-08 5e-08 out 8e-08 2e-05 4e-08 3e-09 1e-05 surf 2e-07 4e-09 2e-07 1e-07 6e-09 1e-08 2e-08 1e-07 | interface chi 3e-09 jump 3e-09 4e-08 2e-10 7e-11 2e-09 grad 2e-08 3e-07 1e-09 4e-10 1e-08
+    r_I 0.47096..0.47096 Theta/e2 1e-08 X2 0.64536 0.64536 0.64537 target 0.60416 J/e2 0.3000000 p/pst 0.7908..1.0003 | G-8piT in: 3e-10 of 2e-03, tA 8e-21 of 1e-05 (sign flipped 3e-05); out 5e-13 of 2e-03, tA 6e-22 of 1e-06 (2e-06)
+    L_i 11.4765 (11.5017) B_i -129.601 (-128.069) steps 2e+03 2e-01 4e-05 2e-05 2e-05 t 29
+A e=0.0003 LM,KI,KO=8,12,24 | max row on grid 2e-05 | off grid: in 7e-08 3e-08 3e-09 7e-09 6e-08 out 8e-08 2e-05 4e-08 3e-09 1e-05 surf 3e-07 5e-09 2e-07 1e-07 6e-08 2e-08 3e-08 2e-07 | interface chi 9e-08 jump 2e-07 8e-07 2e-09 5e-10 3e-08 grad 2e-06 1e-05 3e-08 8e-09 4e-07
+    r_I 0.47096..0.47096 Theta/e2 5e-08 X2 0.64536 0.64536 0.64537 target 0.60416 J/e2 0.3000000 p/pst 0.7908..1.0003 | G-8piT in: 5e-10 of 2e-03, tA 7e-21 of 1e-05 (sign flipped 3e-05); out 6e-13 of 2e-03, tA 4e-22 of 1e-06 (2e-06)
+    L_i 11.4764 (11.5017) B_i -129.600 (-128.069) steps 2e+03 2e-01 3e-05 2e-05 2e-05 t 61

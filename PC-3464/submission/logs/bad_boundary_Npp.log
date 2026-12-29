@@ -1,0 +1,25 @@
+PASS  degrees: X, a_t, a_phi, a_psi <= (2,2) and N^mn <= (4,4) in (u,v), (u-v)^2 N^tt <= (6,6)
+PASS  (1.6) X = (m-1) P, P in closed form (c free)
+PASS  (1.7) a_t in closed form (c free)
+PASS  a_t vanishes on u=v
+PASS  (A.3) constants C^mn
+PASS  tau1 is the same on u=x1 and u=x3 (r -> 1/r)
+PASS  p_psi^2-p_phi^2 = (1-c^2) F+ F-
+FAIL  (1.8) rank one, u=x1
+PASS  (1.9) A(vector) constant and equal to the printed value, u=x1
+FAIL  (1.8) rank one, u=x3
+PASS  (1.9) A(vector) constant and equal to the printed value, u=x3
+FAIL  (1.8) rank one, v=x1
+PASS  (1.9) A(vector) constant and equal to the printed value, v=x1
+FAIL  (1.8) rank one, v=x3
+PASS  (1.9) A(vector) constant and equal to the printed value, v=x3
+PASS  (1.10) dipole: A(n1)|x1 - A(n1)|x3
+PASS  (1.11) P(x1,x1)
+PASS  (1.12) P(x3,x1)
+PASS  E = (1-m h)^2/h
+FAIL  (1.8) rank one, v=h (h a root of q2)
+PASS  (1.9) A(vector) constant and equal to the printed value, v=h (h a root of q2)
+FAIL  (1.8) rank one, u=h (h a root of q2)
+PASS  (1.9) A(vector) constant and equal to the printed value, u=h (h a root of q2)
+RESULT boundary: FAIL
+time="2026-12-28T13:19:41+01:00" level=fatal msg="exec failed with exit code 1"

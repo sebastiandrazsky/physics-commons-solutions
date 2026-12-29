@@ -1,0 +1,14 @@
+PASS  (a) gauge field zero
+PASS  (a) conformal factor, k=L'(1-nu)/(4 sqrt nu)
+PASS  (a) T(n1)=T(n2)=0
+PASS  (a) Killing block, all components, with one angle reversed
+PASS  (b) 4 q^2 R^2/(calQ-q^2)^2 = 4p^2/(3(p^2+1))
+PASS  (b) b->+1: conformal factor
+PASS  (b) b->+1: inverse metric in (T/(1-b^2),phi1,phi2), six components, orientation signs (1, 1, -1)
+PASS  (b) b->+1: gauge field A = +-f dt etc. up to constants
+PASS  (b) b->+1: M=|Q| (sqrt3/2 normalisation), D^2=q^2, 4|Q|/(3 D^2) = calQ/q^2
+PASS  (b) b->-1: conformal factor
+PASS  (b) b->-1: inverse metric in (T/(1-b^2),phi1,phi2), six components, orientation signs (1, -1, -1)
+PASS  (b) b->-1: gauge field A = +-f dt etc. up to constants
+PASS  (b) b->-1: M=|Q| (sqrt3/2 normalisation), D^2=q^2, 4|Q|/(3 D^2) = calQ/q^2
+RESULT special_c: PASS (13 checks)

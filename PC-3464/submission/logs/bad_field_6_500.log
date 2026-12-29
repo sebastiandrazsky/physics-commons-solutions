@@ -1,0 +1,4 @@
+control: 1 added to coefficient no. 500 of at
+prime 2305842009213693919  w-node 5 (w=-8) done, points 4914000, nonzero residuals 3477600, 7 s
+  REJECTED A1         nonzero at 3477600 of 4914000 points
+RESULT prime 2305842009213693919 w-nodes [5,6) of 27, m-nodes 24, sigma 1: FAIL

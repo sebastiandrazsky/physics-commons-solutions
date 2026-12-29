@@ -1,0 +1,31 @@
+A1         deg(u,v,w,m,q,c,b) <= (2,2,6,5,4,2,3)   L1 norm <= 2.431e+05
+A2^t       deg(u,v,w,m,q,c,b) <= (8,8,16,14,8,4,7)   L1 norm <= 5.534e+13
+A2^p       deg(u,v,w,m,q,c,b) <= (6,6,15,13,8,4,4)   L1 norm <= 1.330e+12
+A2^s       deg(u,v,w,m,q,c,b) <= (6,6,15,13,8,4,4)   L1 norm <= 1.159e+12
+A3_t^t     deg(u,v,w,m,q,c,b) <= (8,8,16,14,8,4,6)   L1 norm <= 4.497e+13
+A3_t^p     deg(u,v,w,m,q,c,b) <= (6,6,15,13,8,4,3)   L1 norm <= 8.558e+11
+A3_t^s     deg(u,v,w,m,q,c,b) <= (6,6,15,13,8,4,3)   L1 norm <= 8.350e+11
+A3_p^t     deg(u,v,w,m,q,c,b) <= (8,8,17,15,8,4,8)   L1 norm <= 1.657e+14
+A3_p^p     deg(u,v,w,m,q,c,b) <= (8,8,16,14,8,4,5)   L1 norm <= 2.494e+13
+A3_p^s     deg(u,v,w,m,q,c,b) <= (8,8,16,14,8,4,5)   L1 norm <= 1.175e+13
+A3_s^t     deg(u,v,w,m,q,c,b) <= (8,8,17,15,8,4,8)   L1 norm <= 1.893e+14
+A3_s^p     deg(u,v,w,m,q,c,b) <= (8,8,16,14,8,4,5)   L1 norm <= 1.548e+13
+A3_s^s     deg(u,v,w,m,q,c,b) <= (8,8,16,14,8,4,5)   L1 norm <= 2.561e+13
+A4         deg(u,v,w,m,q,c,b) <= (8,8,16,14,8,4,6)   L1 norm <= 2.822e+13
+A5         deg(u,v,w,m,q,c,b) <= (14,14,26,23,12,6,6)   L1 norm <= 1.798e+21
+Max^t      deg(u,v,w,m,q,c,b) <= (13,13,24,21,12,6,9)   L1 norm <= 3.428e+21
+Max^p      deg(u,v,w,m,q,c,b) <= (10,10,23,20,12,6,6)   L1 norm <= 3.358e+19
+Max^s      deg(u,v,w,m,q,c,b) <= (10,10,23,20,12,6,6)   L1 norm <= 3.017e+19
+Ein_t^p    deg(u,v,w,m,q,c,b) <= (10,10,23,20,12,6,5)   L1 norm <= 4.726e+19
+Ein_t^s    deg(u,v,w,m,q,c,b) <= (10,10,23,20,12,6,5)   L1 norm <= 4.497e+19
+Ein_p^p    deg(u,v,w,m,q,c,b) <= (14,14,24,21,12,6,8)   L1 norm <= 7.609e+21
+Ein_p^s    deg(u,v,w,m,q,c,b) <= (13,13,24,21,12,6,7)   L1 norm <= 1.466e+21
+Ein_s^p    deg(u,v,w,m,q,c,b) <= (13,13,24,21,12,6,7)   L1 norm <= 1.805e+21
+Ein_s^s    deg(u,v,w,m,q,c,b) <= (14,14,24,21,12,6,8)   L1 norm <= 7.610e+21
+Ein_uv     deg(u,v,w,m,q,c,b) <= (11,11,22,19,12,6,8)   L1 norm <= 5.206e+20
+Ein_uu-vv  deg(u,v,w,m,q,c,b) <= (14,14,24,21,12,6,8)   L1 norm <= 2.977e+22
+Ein_uu+vv  deg(u,v,w,m,q,c,b) <= (14,14,24,21,12,6,8)   L1 norm <= 2.457e+22
+max degrees 14 14 26 23 12 6 9  grid points 1.327e+08
+max L1 norm 29769777148849783654400
+primes 2305842009213693919 2305841009213693947 product 5316905065612635762911408891001008293  ratio 1.79e+14  OK: product > norm
+RESULT PASS

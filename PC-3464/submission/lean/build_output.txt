@@ -1,0 +1,103 @@
+Clean build of the project in this folder, 28 December 2026: started from an empty build folder with compiled Mathlib v4.35.0, two cores, 9909 s.
+sha256 of the list of sha256 sums of all files in Ring/ (find Ring -name '*.lean' | sort | xargs shasum -a 256 | shasum -a 256): 057cec534aaec4c24ccf18ac3d6c61d56fb9fa2e2ec65bd0087d3dc2c0b2ad8f
+
+⚠ [9046/9059] Built Ring.Smooth (593s)
+⚠ [9047/9059] Built Ring.Geo (12s)
+✔ [9048/9062] Built Ring.Block (57s)
+✔ [9049/9062] Built Ring.Red (34s)
+⚠ [9050/9064] Built Ring.Kron (10s)
+✔ [9051/9064] Built Ring.Sol (37s)
+⚠ [9052/9064] Built Ring.Mid (44s)
+⚠ [9053/9066] Built Ring.Refl (20s)
+✔ [9054/9066] Built Ring.FO (240s)
+⚠ [9055/9068] Built Ring.Uv (76s)
+✔ [9056/9068] Built Ring.DataCmd (27s)
+✔ [9057/9068] Built Ring.Alg (24s)
+✔ [9058/9069] Built Ring.Fields (79s)
+✔ [9059/9069] Built Ring.Chk (12s)
+✔ [9060/9070] Built Ring.PolysB (58s)
+✔ [9061/9070] Built Ring.PolysA (59s)
+⚠ [9062/9071] Built Ring.UvS (44s)
+✔ [9063/9072] Built Ring.Id.inv00 (146s)
+✔ [9064/9072] Built Ring.Id.inv01 (41s)
+✔ [9065/9072] Built Ring.Id.inv02 (46s)
+✔ [9066/9072] Built Ring.Cons (100s)
+✔ [9067/9073] Built Ring.Id.inv11 (171s)
+✔ [9068/9074] Built Ring.Id.inv12 (67s)
+⚠ [9069/9074] Built Ring.Ein (24s)
+✔ [9070/9075] Built Ring.Id.inv10 (279s)
+✔ [9071/9075] Built Ring.Id.inv21 (77s)
+⚠ [9072/9076] Built Ring.Fin (26s)
+✔ [9073/9076] Built Ring.Id.inv22 (64s)
+✔ [9074/9077] Built Ring.Units (28s)
+✔ [9075/9078] Built Ring.Id.inv20 (142s)
+✔ [9076/9079] Built Ring.Id.r1 (28s)
+✔ [9077/9080] Built Ring.Id.r2 (24s)
+✔ [9078/9081] Built Ring.Id.r0 (124s)
+✔ [9079/9082] Built Ring.Id.adj0 (17s)
+✔ [9080/9083] Built Ring.Id.adj1 (52s)
+✔ [9081/9084] Built Ring.Id.adj2 (40s)
+✔ [9082/9085] Built Ring.Id.max1v (39s)
+✔ [9083/9086] Built Ring.Id.max2v (44s)
+✔ [9084/9087] Built Ring.Id.max0v (189s)
+✔ [9085/9088] Built Ring.Id.ytpv (28s)
+✔ [9086/9089] Built Ring.Id.ytsv (26s)
+✔ [9087/9090] Built Ring.Id.ypsv (65s)
+✔ [9088/9091] Built Ring.Id.yspv (62s)
+✔ [9089/9092] Built Ring.Id.yd1v (96s)
+✔ [9090/9093] Built Ring.Id.yptv (197s)
+✔ [9091/9094] Built Ring.Id.ystv (204s)
+✔ [9092/9095] Built Ring.Id.yd2v (252s)
+✔ [9093/9096] Built Ring.Id.max1u (26s)
+✔ [9094/9097] Built Ring.Id.max2u (27s)
+✔ [9095/9098] Built Ring.Id.max0u (116s)
+✔ [9096/9099] Built Ring.Id.ytpu (29s)
+✔ [9097/9100] Built Ring.Id.ytsu (27s)
+✔ [9098/9101] Built Ring.Id.ypsu (59s)
+✔ [9099/9102] Built Ring.Id.yspu (48s)
+✔ [9100/9103] Built Ring.Id.yd1u (229s)
+✔ [9101/9104] Built Ring.Id.yptu (1173s)
+✔ [9102/9105] Built Ring.Id.ystu (707s)
+✔ [9103/9106] Built Ring.Id.yd2u (565s)
+✔ [9104/9106] Built Ring.Id.pt (314s)
+✔ [9105/9108] Built Ring.Id.be (89s)
+✔ [9106/9111] Built Ring.Id.Cuv (635s)
+✔ [9107/9111] Built Ring.Id.Ctl (791s)
+✔ [9108/9112] Built Ring.Id.Ctr (530s)
+⚠ [9109/9112] Built Ring.Conv (95s)
+✔ [9110/9115] Built Ring.Id.Xf (14s)
+⚠ [9111/9115] Built Ring.Main (15s)
+✔ [9112/9118] Built Ring.Id.Dec (20s)
+⚠ [9113/9119] Built Ring.Pos (39s)
+✔ [9114/9119] Built Ring.Decomp (83s)
+✔ [9116/9121] Built Ring.Tr (12s)
+⚠ [9117/9121] Built Ring.Sig (18s)
+✔ [9118/9121] Built Ring.Xform (22s)
+⚠ [9119/9121] Built Ring.Scale (6.5s)
+✔ [9120/9121] Built Ring.Exterior (20s)
+Ring/Final.lean:226:0: 'Ring5.Par.field_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring/Final.lean:227:0: 'Ring5.black_ring_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring/Final.lean:228:0: 'Ring5.five_parameter_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring/Final.lean:229:0: 'Ring5.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring/Final.lean:230:0: 'Ring5.openPar_isOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring/Final.lean:231:0: 'Ring5.openPar_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9121 jobs).
+
+== lake env lean on a file with: import Ring.Final; #check @Ring5.five_parameter_family; #print axioms Ring5.five_parameter_family
+@Ring5.five_parameter_family : ∀ {L w m q b : ℝ},
+  0 < L →
+    4 < w →
+      |m| < 1 →
+        m ^ 2 * w ≤ (1 - |m|) ^ 2 →
+          |b| < 1 →
+            0 < 1 - q ^ 2 * (w - 4) * ((1 - m) ^ 2 - m ^ 2 * w) + q * (1 - m) * (w - 4) →
+              0 < 1 - q ^ 2 * (w - 4) * ((1 - m) ^ 2 - m ^ 2 * w) - q * (1 - m) * (w - 4) →
+                ∀ (x : Fin 5 → ℝ),
+                  Ring5.Ext { w := w, m := m, q := q, c := Ring5.balC m b, b := b } (x 3) (x 4) →
+                    have P := { w := w, m := m, q := q, c := Ring5.balC m b, b := b };
+                    (Ring5.Lorentzian fun i j => Ring5.scM L P.metric i j x) ∧
+                      (∀ (i j : Fin 5), ContDiffAt ℝ (↑⊤) (Ring5.scM L P.metric i j) x) ∧
+                        (∀ (i : Fin 5), ContDiffAt ℝ (↑⊤) (Ring5.scA L P.gauge i) x) ∧
+                          Ring5.Einstein (Ring5.scM L P.metric) (Ring5.scA L P.gauge) x ∧
+                            Ring5.Maxwell (Ring5.scM L P.metric) (Ring5.scA L P.gauge) x
+'Ring5.five_parameter_family' depends on axioms: [propext, Classical.choice, Quot.sound]

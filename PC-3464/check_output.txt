@@ -1,0 +1,62 @@
+PC-3464. Two recorded outputs: (1) submission/verify.sh, full run; (2) submission/lean, clean build.
+The registered checker of PC-3464 was not run: it tests a different statement (see README.md).
+
+(1) cd submission && ./verify.sh
+
+== steps
+PASS  data                             0s  sha256 of data/polys2.txt (the solution)
+PASS  field_build                      4s  compile the grid certificate
+PASS  field_derive                    39s  Section 2.2: auxiliary polynomials (not trusted later)
+PASS  field_bounds                     1s  Section 2.4: degrees, height < product of the two primes
+PASS  field_p0                       188s  Section 2: prime 0, 27 polynomials vanish on the full grid
+PASS  field_p1                       188s  Section 2: prime 1, 27 polynomials vanish on the full grid
+PASS  field_brute                      1s  cross-check of Section 2 against the 5D tensors at random points
+PASS  boundary                         4s  Section 1.3, Appendix A: closed forms and values on the edges
+PASS  closed_quick                     0s  Appendix A: complete closed form at a random point mod 2^127-1
+PASS  positivity                       3s  Section 3.1, 3.4: identities for P>0 and for q=b=0
+PASS  n3T                              1s  Section 3.2: dT(nu) != 0 (Bernstein certificate)
+PASS  charges                          6s  Section 4: M, Q, J_S1, J_S2 from the metric at infinity
+PASS  horizon                          2s  Section 4.3: surface gravity and area at random points mod 2^127-1
+PASS  jacobian                         0s  Section 4.4, 4.5: independence of the five charges; two rings with equal charges
+PASS  limitC                           2s  Section 5.3: branch C is a limit of the family
+PASS  branchC                          1s  Section 5.3: axes, horizon, sign, charges of branch C
+PASS  nearhor_A                        3s  Section 5.4: near-horizon geometry and area law, branch A
+PASS  nearhor_B                       19s  Section 5.4: near-horizon geometry and area law, branch B
+PASS  nearhor_C                        0s  Section 5.4: near-horizon geometry and area law, branch C
+PASS  extremal_charges                 3s  Section 5.5: extremal Jacobians; ring pairs with equal J_S1, J_S2, Q, D
+PASS  thinlimit                        0s  Section 5.6: thin-ring limits of branches A and B
+PASS  special_st                       4s  Section 6.1: m=0 is the Suzuki-Tomizawa ring
+PASS  special_ps                       1s  Section 6.2: m=b=0 is the Pomeransky-Sen'kov ring
+PASS  special_dip                      1s  Section 6.3: q=b=0 is Emparan's dipole ring
+PASS  special_c                        5s  Section 6.4: extremal PS ring and supersymmetric ring from C
+PASS  sample                          13s  sanity check of the inequalities at random rational points
+== controls (falsified input; PASS means that it was rejected)
+PASS  bad_field_cs                     7s  rejected: wrong sign of the Chern-Simons term
+PASS  bad_field_0_700                  7s  rejected: 1 added to one coefficient (polynomial, term) = (0 700)
+PASS  bad_field_1_2000                 7s  rejected: 1 added to one coefficient (polynomial, term) = (1 2000)
+PASS  bad_field_4_9000                 7s  rejected: 1 added to one coefficient (polynomial, term) = (4 9000)
+PASS  bad_field_6_500                  6s  rejected: 1 added to one coefficient (polynomial, term) = (6 500)
+PASS  bad_field_7_1800                 7s  rejected: 1 added to one coefficient (polynomial, term) = (7 1800)
+PASS  bad_field_9_40000                7s  rejected: 1 added to one coefficient (polynomial, term) = (9 40000)
+PASS  bad_boundary_X                   3s  rejected: 1 added to a coefficient of X (BADPOLY=X:700)
+PASS  bad_boundary_Npp                 1s  rejected: 1 added to a coefficient of Npp (BADPOLY=Npp:2000)
+PASS  bad_limitC_ntt                   1s  rejected: 1 added to a coefficient of ntt (BADPOLY=ntt:40000)
+PASS  bad_limitC_tab                   2s  rejected: 1 added to X in metric_C.txt (BADTAB=X)
+PASS  bad_branchC_tab                  1s  rejected: 1 added to ntt in metric_C.txt (BADTAB=ntt)
+PASS  bad_nearhor_tab                  1s  rejected: 1 added to M12 in nearhorizon_C.txt (BADTAB=M12)
+PASS  bad_positivity_Q1                2s  rejected: printed formula for Q1 changed (BAD=Q1)
+PASS  bad_n3T_nut                      1s  rejected: printed formula for nu^t changed (BAD=nut)
+PASS  bad_charges_Kc                   6s  rejected: printed formula for the charges changed (BAD=Kc)
+PASS  bad_horizon_kap2                 2s  rejected: printed formula for the surface gravity changed (BAD=kap2)
+PASS  bad_horizon_alt                  2s  rejected: printed definition of alpha_t changed (BAD=alt)
+PASS  bad_nearhor_Far                  1s  rejected: printed area law changed (BAD=Far)
+PASS  bad_special_st                   0s  rejected: sign of h_5 as printed in arXiv:2407.18142v3, (47) (ST_PRINTED=1 STOP=1)
+PASS  coverage                       112s  each printed formula changed by 1 in turn: every change is detected
+== 47 lines, 0 FAIL, 484 s, mode full
+ALL PASS
+
+(2) cd submission/lean && lake build        (complete output: submission/lean/build_output.txt)
+
+Clean build of the project in this folder, 28 December 2026: started from an empty build folder with compiled Mathlib v4.35.0, two cores, 9909 s.
+Ring/Final.lean:228:0: 'Ring5.five_parameter_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9121 jobs).

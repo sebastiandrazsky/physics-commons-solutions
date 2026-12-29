@@ -1,0 +1,16 @@
+control: 1 added to coefficient no. 2000 of Npp
+prime 2305842009213693919  w-node 5 (w=-8) done, points 4914000, nonzero residuals 49703014, 7 s
+  REJECTED A2^p       nonzero at 3751486 of 4914000 points
+  REJECTED A3_t^p     nonzero at 3752136 of 4914000 points
+  REJECTED A3_p^p     nonzero at 3698040 of 4914000 points
+  REJECTED A3_s^p     nonzero at 3482160 of 4914000 points
+  REJECTED A5         nonzero at 3698400 of 4914000 points
+  REJECTED Max^p      nonzero at 4018176 of 4914000 points
+  REJECTED Ein_t^p    nonzero at 4293072 of 4914000 points
+  REJECTED Ein_p^p    nonzero at 4022640 of 4914000 points
+  REJECTED Ein_s^p    nonzero at 4022592 of 4914000 points
+  REJECTED Ein_s^s    nonzero at 3476184 of 4914000 points
+  REJECTED Ein_uv     nonzero at 3732528 of 4914000 points
+  REJECTED Ein_uu-vv  nonzero at 4003104 of 4914000 points
+  REJECTED Ein_uu+vv  nonzero at 3752496 of 4914000 points
+RESULT prime 2305842009213693919 w-nodes [5,6) of 27, m-nodes 24, sigma 1: FAIL

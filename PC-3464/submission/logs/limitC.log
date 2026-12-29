@@ -1,0 +1,12 @@
+PASS  Q0^2 E0 = 1 for m=(1-p^2)/(3+p^2), Q0=(3+p^2)/(4p)
+PASS  X = eps^2 X_C + O(eps^3), X_C as in metric_C.txt  [0 s]
+PASS  at = eps^2 at_C + O(eps^3), at_C as in metric_C.txt  [0 s]
+PASS  ap = eps^2 ap_C + O(eps^3), ap_C as in metric_C.txt  [0 s]
+PASS  as = eps^2 as_C + O(eps^3), as_C as in metric_C.txt  [0 s]
+PASS  Npp = eps^4 Npp_C + O(eps^5), Npp_C as in metric_C.txt  [0 s]
+PASS  Nps = eps^4 Nps_C + O(eps^5), Nps_C as in metric_C.txt  [0 s]
+PASS  Nss = eps^4 Nss_C + O(eps^5), Nss_C as in metric_C.txt  [0 s]
+PASS  Ntp = eps^4 Ntp_C + O(eps^5), Ntp_C as in metric_C.txt  [1 s]
+PASS  Nts = eps^4 Nts_C + O(eps^5), Nts_C as in metric_C.txt  [1 s]
+PASS  ntt = eps^6 ntt_C + O(eps^7), ntt_C as in metric_C.txt  [2 s]
+RESULT limitC: PASS (11 checks)

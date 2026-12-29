@@ -1,0 +1,31 @@
+A. D_m/(I_m J_m) by another method (Simpson), one common law lambda_n
+ n=1  2:0.68655 3:0.78547 4:0.83727 10:0.93384 40:0.98337 80:0.99168
+ n=2  2:0.09209 3:0.21397 4:0.33601 10:0.65493 40:0.89961 80:0.94842
+ n=3  2:-0.00119 3:-0.00357 4:0.05257 10:0.35193 40:0.77214 80:0.87858
+ n=6  2:0.00128 3:-0.00015 4:0.00002 10:0.00774 40:0.33531 80:0.57975
+B. integrals of Lemma E1: n, int G r^6 - (1/7-2/lambda^2)
+  5.763459 1.0e-14
+  9.095011 2.5e-14
+  12.322941 4.6e-14
+  15.514603 7.3e-14
+  18.689036 1.1e-13
+  21.853874 1.5e-13
+  25.012803 1.9e-13
+  28.167830 2.4e-13
+C. Tomimatsu-Sato delta=2 covered for |J|/M^2 > 0.30105 (kappa_8=3.508411)
+D. two-cell flow with zero angular momentum (Section 4), solvability of the low modes
+  x0=5.657633 l1=12.050474 jump of chi''=4931.250 max|M| inner 0.8346 outer 0.7670
+  m: value f(1); minors/(IJ) for the laws of the inner and of the outer cell
+  1: 0.2508  -0.42478 -0.64340
+  2: -0.0621  -0.68487 0.44411
+  3: 0.0295  -0.78476 0.89905
+  4: 0.1810  -0.83683 1.10174
+  5: 0.3200  -0.86871 1.20437
+  6: 0.4347  -0.89020 1.25885
+  8: 0.6007  -0.91732 1.30072
+  12: 0.7804  -0.94468 1.29476
+  20: 0.9130  -0.96673 1.23541
+  40: 0.9837  -0.98334 1.14466
+E. interface term in the linearised equation: the family with outer constant ell (r_1 moves), ell_i fixed.
+  with jump: inner -4.681464 outer 4.681463 sum -1.70e-06 (must be 0)
+  without (control) jump: inner -4.681464 outer 0.227865 sum -4.45e+00 (must be 0)
